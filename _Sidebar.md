@@ -8,13 +8,17 @@
 <br>
 
 > ## Command Service
-> [CommandService](https://github.com/paigeroid/noscord.js/wiki/CommandService)<br>
-> [create()](https://github.com/paigeroid/noscord.js/wiki/create-command)<br>
+> [Guide](https://github.com/paigeroid/noscord.js/wiki/Command-Service-Guide)<br>
+> [Methods](https://github.com/paigeroid/noscord.js/wiki/Command-Service-Methods)<br>
 
 <br>
 
 > ## User Service
-> [UserService](https://github.com/paigeroid/noscord.js/wiki/UserService)<br>
-> [get()](https://github.com/paigeroid/noscord.js/wiki/get-user)<br>
-> [list()](https://github.com/paigeroid/noscord.js/wiki/user-list)<br>
-> [bots()](https://github.com/paigeroid/noscord.js/wiki/bots-list)<br>
+> [Guide](https://github.com/paigeroid/noscord.js/wiki/User-Service-Guide)<br>
+> [Methods](https://github.com/paigeroid/noscord.js/wiki/User-Service-Methods)<br>
+
+<br>
+
+> ## Channel Service
+> [Guide](https://github.com/paigeroid/noscord.js/wiki/Channel-Service-Guide)<br>
+> [Methods](https://github.com/paigeroid/noscord.js/wiki/Channel-Service-Methods)<br>
