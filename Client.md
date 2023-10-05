@@ -16,7 +16,7 @@ the Client class is initiated pretty much the exact same as the Discord.JS Clien
 
 
 # Part 2: logging in
-the way you log into your bot is you use what's called a token<br>
+the way you log into your bot is using what's called a bot token<br>
 to get your token you have to go to https://discord.com/developers/applications and create a new application<br>
 once you've done this go into your new application and click on the section about bots<br>
 once you're there it should automatically create your application and you should be able to get your token<br><br>
