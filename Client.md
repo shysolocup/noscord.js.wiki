@@ -44,7 +44,10 @@ in this example when the bot logs in it prints "logged in as (your bots username
 ```js
 const { Client } = require('noscord.js');
 const client = new Client({ intents: /* intents would go here */ });
+
+
 const token = "your token here";
+
 
 client.on("ready", (ctx) => {
     console.log(`logged in as ${ctx.user.username}`);
