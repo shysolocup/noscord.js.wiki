@@ -4,6 +4,7 @@
 > ## Introduction
 > [Client](https://github.com/paigeroid/noscord.js/wiki/Client)<br>
 > [Services](https://github.com/paigeroid/noscord.js/wiki/Services)<br>
+> [Events](https://github.com/paigeroid/noscord.js/wiki/Events)<br>
 
 <br>
 
