@@ -1,4 +1,4 @@
-# noscord.js docs
+# noscord.JS docs
 ## [Home](https://github.com/paigeroid/noscord.js/wiki)<br>
 
 > ## Introduction
