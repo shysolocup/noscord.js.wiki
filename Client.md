@@ -1,5 +1,3 @@
-# Client
-
 ```js
 const { Client } = require('noscord.js');
 
