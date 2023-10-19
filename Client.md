@@ -16,3 +16,5 @@ const client = new Client({ intents: /* intents here */ });
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.types) types | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.off()) off() | |
 | | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.onPress()) onPress()  | |
 | | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.onSubmit()) onSubmit() | |
+
+<br> <h2> [⬅ Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h2>
