@@ -1,4 +1,4 @@
-object containing custom permissions<br><br>
+object containing noscord.js' custom permissions<br><br>
 ```js
 client._custPerms
 ```
