@@ -1,4 +1,4 @@
-# noscord.JS Docs
+# [noscord.JS Docs](https://youtu.be/dQw4w9WgXcQ)
 a hub for noscord.JS development information, most things will appear here.. eventually
 
 <br>
