@@ -4,7 +4,7 @@ arguments:
 - ?description `String`
 - ?options `Array`
 - ?nsfw `Boolean`
-- action `Function`
+- action `Function`: it'll always grab the last argument as the action
 <br>
 
 returns:
