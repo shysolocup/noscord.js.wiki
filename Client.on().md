@@ -1,6 +1,6 @@
 method that responds to events<br>
 arguments: 
-- event `String`
+- event/events `String/Array`
 - action `Function`
 <br><br>
 
@@ -12,6 +12,11 @@ client.on("ready", (ctx) => {
 
 client.on("send", (ctx) => {
     ctx.reply(`hi ${ctx.author.mention}! I noticed that you sent a message!`);
+});
+
+
+client.on(["delete", "edit"], (ctx) => {
+    ctx.channel.send(`hi ${ctx.author.mention}! I noticed that your message got edited or deleted!`)
 });
 ```
 
