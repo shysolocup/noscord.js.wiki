@@ -1,5 +1,5 @@
 # noscord.JS Documentation
-- ### Client
+- ### [Client](https://github.com/paigeroid/noscord.js/wiki/Client)
 - ### Services
 - ### Events
 - ### Users
