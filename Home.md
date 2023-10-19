@@ -1,17 +1,2 @@
 # noscord.JS Docs
-- ### [Client](https://github.com/paigeroid/noscord.js/wiki/Client)
-- ### Services
-- ### Events
-- ### Users
-- ### Messages
-- ### Guilds
-- ### Channels
-- ### Permissions
-- ### Roles
-- ### Attachments
-- ### Components
-- ### App
-- ### Voice
-- ### Types
-- ### Errors
-- ### Addons
+a hub for noscord.JS development information, most things will appear here.. eventually
