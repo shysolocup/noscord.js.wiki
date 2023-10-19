@@ -1,4 +1,4 @@
-## [⬅ Back](https://github.com/paigeroid/noscord.js/wiki/Client)<br>
+# [⬅ Back](https://github.com/paigeroid/noscord.js/wiki/Client)<br>
 
 (NOTE: only available after logging in)<br>
 
