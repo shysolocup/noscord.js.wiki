@@ -1,5 +1,5 @@
 # noscord.JS docs
-## [Home](https://github.com/paigeroid/noscord.js/wiki)<br>
+## [Home](https://github.com/paigeroid/noscord.js/wiki)
 - ### [Client](https://github.com/paigeroid/noscord.js/wiki/Client)
 - ### Services
 - ### Events
