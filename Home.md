@@ -11,7 +11,7 @@ npm i noscord.js
 npm i paigeroid/noscord.js
 ```
 
-<br><br>
+<br>
 
 ```js
 const { Client } = require('noscord.js');
