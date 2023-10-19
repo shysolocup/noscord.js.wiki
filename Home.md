@@ -1,4 +1,4 @@
-# noscord.JS Documentation
+# noscord.JS Docs
 - ### [Client](https://github.com/paigeroid/noscord.js/wiki/Client)
 - ### Services
 - ### Events
