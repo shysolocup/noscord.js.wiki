@@ -1,3 +1,7 @@
+# [⬅ Back](https://github.com/paigeroid/noscord.js/wiki/Client)
+
+<br>
+
 (NOTE: only available after logging in)<br>
 
 the token for the bot<br><br>
