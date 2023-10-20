@@ -11,3 +11,5 @@
 | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Types) Types </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Errors) Errors </b> | 
 | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Addons) Addons </b> |
 | | |
+
+<br>
