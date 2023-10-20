@@ -11,7 +11,7 @@
 - ## [Attachments](https://github.com/paigeroid/noscord.js/wiki/Attachments)
 - ## [Components](https://github.com/paigeroid/noscord.js/wiki/Components)
 - ## [App](https://github.com/paigeroid/noscord.js/wiki/App)
-- > ### [random](https://github.com/paigeroid/noscord.js/wiki/App.random)
+- ## [Random](https://github.com/paigeroid/noscord.js/App.random)
 - ## [Voice](https://github.com/paigeroid/noscord.js/wiki/Voice)
 - ## [Types](https://github.com/paigeroid/noscord.js/wiki/Types)
 - ## [Errors](https://github.com/paigeroid/noscord.js/wiki/Errors)
