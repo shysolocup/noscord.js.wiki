@@ -12,4 +12,4 @@ client.on("name", (a, b) => {
 event.fire(1, 2);
 ```
 
-<br> <h1> [⬅ Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
+<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
