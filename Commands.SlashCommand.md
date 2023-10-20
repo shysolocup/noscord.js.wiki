@@ -13,12 +13,10 @@ new commands.SlashCommand(info, data);
 
 ```js
 {
-    info: {
-        name: String,
-        description: String,
-        options: Array,
-        nsfw: Boolean
-    },
+    name: String,
+    description: String,
+    options: Array,
+    nsfw: Boolean
 
     data: Function
 }
