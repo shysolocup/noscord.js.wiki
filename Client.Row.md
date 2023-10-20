@@ -6,4 +6,4 @@ let row = new client.Row([
 ]);
 ```
 
-<br> <h1> [⬅ Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
+<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
