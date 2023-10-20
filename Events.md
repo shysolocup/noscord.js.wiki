@@ -1,0 +1,14 @@
+```js
+client.import("events");
+
+let event = new events.Event();
+client.events.push("name", event);
+```
+
+<br>
+
+| <h3>Methods</h3> | <h3>Classes</h3> |
+| - | - |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.create()) create() | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.Event) Event |
+
+<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki) </h1>
