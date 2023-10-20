@@ -13,9 +13,10 @@ npm i paigeroid/noscord.js
 
 | | | | | |
 | - | - | - | - | - |
-| <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Client) Client </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Events) Events </b> | [🛈](https://github.com/paigeroid/noscord.js/wiki/Users) Users | [🛈](https://github.com/paigeroid/noscord.js/wiki/Messages) Messages | [🛈](https://github.com/paigeroid/noscord.js/wiki/Guilds) Guilds |
+| <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Client) Client </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Events) Events </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Users) Users </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Messages) Messages </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Guilds) Guilds </b> |
 | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Channels) Channels </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Permissions) Permissions </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Roles) Roles </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Attachments) Attachments </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Components) Components </b> |
 | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/App) App </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Voice) Voice </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Types) Types </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Errors) Errors </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Addons) Addons </b> |
+| | | | | |
 
 <br>
 
