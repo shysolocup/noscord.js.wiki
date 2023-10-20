@@ -1,4 +1,4 @@
-# noscord.JS docs
+# [noscord.JS docs](https://youtu.be/dQw4w9WgXcQ)
 ## [Home](https://github.com/paigeroid/noscord.js/wiki)
 - ## [Client](https://github.com/paigeroid/noscord.js/wiki/Client)
 - ## [Events](https://github.com/paigeroid/noscord.js/wiki/Events)
