@@ -3,4 +3,4 @@ object with the client's types<br><br>
 client.types
 ```
 
-<br> <h1> [⬅ Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
+<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
