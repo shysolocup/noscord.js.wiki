@@ -1,8 +1,7 @@
 # noscord.JS docs
 ## [Home](https://github.com/paigeroid/noscord.js/wiki)
 - ### [Client](https://github.com/paigeroid/noscord.js/wiki/Client)
-- ### [Services](https://github.com/paigeroid/noscord.js/wiki/Services)
-- ### Events
+- ### [Events](https://github.com/paigeroid/noscord.js/wiki/Events)
 - ### Users
 - ### Messages
 - ### Guilds
