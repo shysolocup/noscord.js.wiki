@@ -17,6 +17,8 @@ client.import("cool");
 console.log(cool.data);
 ```
 
+### [source](https://github.com/paigeroid/noscord.js/tree/main/src/Services/AddonService)
+
 <br>
 
 | <h3>Methods</h3> | <h3>Classes</h3> |
