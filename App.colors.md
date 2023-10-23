@@ -3,6 +3,7 @@ object of color hex codes<br><br>
 client.colors
 ```
 
+### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/AppService/custard/colors.js)
 
 | Name | Hex |
 | - | - |
