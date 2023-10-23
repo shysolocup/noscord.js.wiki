@@ -7,4 +7,6 @@ let embed = new client.Embed({
 });
 ```
 
+### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/ComponentService/components/Embed.js)
+
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
