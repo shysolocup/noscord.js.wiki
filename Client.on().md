@@ -20,5 +20,6 @@ client.on(["delete", "edit"], (ctx) => {
 });
 ```
 
+### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Client/custard/on.js)
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
