@@ -18,5 +18,6 @@ const client = new Client({ intents: /* intents here */ });
 | | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.onSubmit()) onSubmit() | | |
 | | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.onCommand()) onCommand() | | |
 | | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.command()) command() | | |
+| | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.command()) spread() | | |
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki) </h1>
