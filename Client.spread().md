@@ -2,7 +2,7 @@ method that spreads out data over another directory if you want to have commands
 
 arguments:
 - directory `String`
-- ?data `Array`: data you want to spread
+- ?data `Array`: data you want to spread (just spreads client if none is given)
 - ?ignore `Array`: files to ignore
 - ?action `Function` what it does with the data
 
@@ -21,7 +21,7 @@ client.on("ready", (ctx) => {
 });
 
 
-client.spread("commands");
+client.spread("commands", [client, "test"]);
 
 
 client.login(token);
@@ -32,10 +32,12 @@ client.login(token);
 ```js
 // commands/ping.js
 
-module.exports = (client) => {
+module.exports = (client, thing) => {
+
+        console.log(thing); // "test"
 	
+
 	client.import("commands", "app", "components");
-	
 	commands.create("ping", "replies with pong", (ctx) => {
 		let timestamp = new Timestamp();
 
