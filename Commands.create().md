@@ -12,7 +12,7 @@ returns:
 
 ### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/CommandService/custard/create.js)
 
-<br><br>
+<br>
 
 ```js
 commands.create("test1", "first test command", (ctx) => {
