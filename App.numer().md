@@ -8,7 +8,8 @@ arguments:
 ```js
 app.numer(2500); // "2,500"
 
-app.numer(2500, { round: 2 }); // "2,500.00"
+app.numer(2500, { roundTo: 1 }); // "2,500.0"
+app.numer(2500, { roundTo: 2 }); // "2,500.00"
 
 app.numer(2500, { currency: "$" }); // "$2,500"
 ```
