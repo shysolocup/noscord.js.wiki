@@ -1,0 +1,25 @@
+```js
+client.import("components");
+
+let embed = new Embed({
+    title: "Test Question",
+    description: "is this real?",
+});
+
+
+let row = new Row([
+    new Button({ id: "true", name: "True", style: "success" }),
+    new Button({ id: "false", name: "False", style: "danger" })
+]);
+```
+
+<br>
+
+| <h3>Classes</h3> |
+| - |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Components.Embed) Embed |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Components.Button) Button |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Components.Selection) Selection |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Components.Row) Row |
+
+<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki) </h1>
