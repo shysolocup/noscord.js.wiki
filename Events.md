@@ -11,4 +11,6 @@ client.events.push("name", event);
 | - | - | - |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.list) list | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.create()) create() | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.Event) Event |
 
+<br>
+
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki) </h1>
