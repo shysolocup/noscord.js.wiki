@@ -50,6 +50,7 @@ module.exports = (client, thing) => {
 module.exports = (client) => {	
 
     client.import("commands", "app", "components");
+
     commands.create("ping", "replies with pong", (ctx) => {
 	let timestamp = new Timestamp();
 
