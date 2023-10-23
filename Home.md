@@ -1,6 +1,8 @@
 # [noscord.JS Docs](https://youtu.be/dQw4w9WgXcQ)
 a hub for noscord.JS development information, most things will appear here.. eventually
 
+<br>
+
 ### Installation
 ```console
 npm i noscord.js
@@ -9,7 +11,7 @@ npm i noscord.js
 npm i paigeroid/noscord.js
 ```
 
-<br>
+<br><br>
 
 | | | | | |
 | - | - | - | - | - |
