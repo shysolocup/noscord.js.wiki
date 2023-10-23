@@ -7,6 +7,8 @@ arguments:
 commands.optionType("user"); // 6
 ```
 
+### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/CommandService/custard/optionType.js)
+
 <br>
 
 
