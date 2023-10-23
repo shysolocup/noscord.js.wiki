@@ -3,7 +3,7 @@ arguments:
 - formatted `String`
 - raw `Number`
 - currency `Any`
-- round `Number`
+- roundTo `Number`
 
 <br>
 
@@ -12,7 +12,7 @@ arguments:
     value: String,
     raw: Number,
     currency: Any,
-    round: Number,
+    roundTo: Number,
     even: Boolean,
     odd: Boolean
 }
