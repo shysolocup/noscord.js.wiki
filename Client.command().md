@@ -12,7 +12,9 @@ arguments:
 returns:
 - context: interaction and info for the command
 
-<br><br>
+### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/CommandService/custard/create.js)
+
+<br>
 
 ```js
 client.command("test1", "first test command", (ctx) => {
@@ -43,8 +45,6 @@ client.command({ name: "test4", desc: "fourth test command", options: options },
     ctx.reply(`Hi <@${userId}>!`);
 });
 ```
-
-### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/CommandService/custard/create.js)
 
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
