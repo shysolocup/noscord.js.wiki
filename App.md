@@ -3,7 +3,8 @@ client.import("app");
 
 
 // colors
-app.colors;
+app.colors.blurple; // '#7289da'
+app.colors.new_blurple; // '#5865f2'
 
 
 // numers
