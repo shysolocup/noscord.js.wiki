@@ -1,0 +1,16 @@
+```js
+client.import("types");
+
+let typed = new types.Message;
+
+await typed.apply(msg);
+```
+
+<br>
+
+| <h3>Types</h3> |
+| - |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message) Message |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.MessageEdit) MessageEdit |
+
+<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki) </h1>
