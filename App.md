@@ -37,6 +37,8 @@ let dt = new Date();
 new Timestamp(dt);
 ```
 
+### [source](https://github.com/paigeroid/noscord.js/tree/main/src/Services/AppService)
+
 <br>
 
 | <h3>Properties</h3> | <h3>Methods</h3> | <h3>Classes</h3> |
