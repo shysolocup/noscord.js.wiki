@@ -7,6 +7,8 @@ app.random.choice([ "a", "b", "c" ]);
 app.random.index([ "a", "b", "c" ]);
 ```
 
+### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/AppService/custard/random.js)
+
 <br>
 
 | <h3> Methods </h3> |
