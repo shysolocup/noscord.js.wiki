@@ -1,19 +1,33 @@
 ```js
 client.import("app");
 
+
+// colors
 app.colors;
 
+
+// time parse
 app.parse("5s"); // 5
 app.parse("5m"); // 300
 
 app.parseMs("5s"); // 5,000
 app.parseMs("5m"); // 300,000
 
-app.random.int(1, 2);
 
+// random
+app.random.int(1, 5);
+app.random.choice([ "a, "b", "c" ])
+
+
+// sleep
 await app.sleep("5s");
 
+
+// timestamp
 new Timestamp()
+
+let dt = new Date();
+new Timestamp(dt);
 ```
 
 <br>
