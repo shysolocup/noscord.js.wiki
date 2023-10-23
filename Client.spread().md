@@ -21,7 +21,8 @@ client.on("ready", (ctx) => {
 });
 
 
-client.spread("commands", [client, "test"]);
+client.spread("stuff", [client, "test"]);
+client.spread("commands");
 
 
 client.login(token);
@@ -30,26 +31,37 @@ client.login(token);
 <br>
 
 ```js
-// commands/ping.js
+// stuff/thing.js
 
 module.exports = (client, thing) => {
 
+    client.on("ready", () => {
         console.log(thing); // "test"
+    });
 	
+}
+```
 
-	client.import("commands", "app", "components");
-	commands.create("ping", "replies with pong", (ctx) => {
-		let timestamp = new Timestamp();
+<br>
 
-		let embed = new Embed({
-			description: "# Pong!",
-			timestamp: timestamp.embed,
-			color: app.colors.blurple,
-			footer: `latency: ${timestamp.latency(ctx)}ms`
-		});
+```js
+// commands/ping.js
 
-		ctx.reply({ embeds: [embed] });
+module.exports = (client) => {	
+
+    client.import("commands", "app", "components");
+    commands.create("ping", "replies with pong", (ctx) => {
+	let timestamp = new Timestamp();
+
+	let embed = new Embed({
+		description: "# Pong!",
+		timestamp: timestamp.embed,
+		color: app.colors.blurple,
+		footer: `latency: ${timestamp.latency(ctx)}ms`
 	});
+
+	ctx.reply({ embeds: [embed] });
+    });
 	
 }
 ```
