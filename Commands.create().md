@@ -8,43 +8,35 @@ arguments:
 <br>
 
 returns:
-- context: interaction for the command
-- command: command info
+- context: interaction and info for the command
 
 <br><br>
 
 ```js
-
-
-commands.create("test1", "first test command", (ctx, cmd) => {
+commands.create("test1", "first test command", (ctx) => {
     ctx.reply("this is a test command!");
 });
 
 
-commands.create({ name: "test2", desc: "second test command"}, (ctx, cmd) => {
+commands.create({ name: "test2", desc: "second test command"}, (ctx) => {
     ctx.reply("this is a test command!");
 });
 
 
 
-let options = [{
-    name: "user", 
-    desc: "a user", 
-    type: "user", 
-    required: true 
-}];
+let options = [{ name: "user", desc: "a user", type: "user", required: true }];
 
 
 
-commands.create("test3", "third test command", options, (ctx, cmd) => {
-    let userId = cmd.args[0].value;
+commands.create("test3", "third test command", options, (ctx) => {
+    let userId = ctx.args[0].value;
 
     ctx.reply(`Hi <@${userId}>!`);
 });
 
 
-commands.create({ name: "test4", desc: "fourth test command", options: options }, (ctx, cmd) => {
-    let userId = cmd.args[0].value;
+commands.create({ name: "test4", desc: "fourth test command", options: options }, (ctx) => {
+    let userId = ctx.args[0].value;
 
     ctx.reply(`Hi <@${userId}>!`);
 });
