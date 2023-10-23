@@ -1,4 +1,12 @@
-method that spreads out data over another directory if you want to have commands in a separate folder<br><br>
+method that spreads out data over another directory if you want to have commands in a separate folder<br>
+
+arguments:
+- directory `String`
+- ?data `Array`: data you want to spread
+- ?ignore `Array`: files to ignore
+- ?action `Function` what it does with the data
+
+<br>
 
 ```js
 // index.js
