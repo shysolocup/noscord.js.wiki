@@ -20,5 +20,6 @@ client.onSubmit("false", (ctx) => {
 });
 ```
 
+### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Client/custard/onSubmit.js)
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
