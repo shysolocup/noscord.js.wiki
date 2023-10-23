@@ -1,3 +1,5 @@
+## ( NOTE: This method is currently broken and is being looked into )
+
 method that creates slash commands<br>
 arguments: 
 - name/data `String/Object`: first argument can either be the name or an object with data
