@@ -3,7 +3,7 @@ method that spreads out data over another directory if you want to have commands
 arguments:
 - directory `String`
 - ?data `Array`: data you want to spread (just spreads client if none is given)
-- ?ignore `Array`: files to ignore
+- ?ignore `Array`: files to ignore (automatically contains index.js and index.ts)
 - ?action `Function` what it does with the data
 
 <br>
