@@ -9,6 +9,8 @@ arguments:
 new commands.SlashCommand(info, data);
 ```
 
+### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/CommandService/custard/SlashCommand.js)
+
 <br>
 
 ```js
