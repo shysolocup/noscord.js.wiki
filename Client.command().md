@@ -1,4 +1,4 @@
-## [( NOTE: This method is currently broken and is being looked into )](https://github.com/paigeroid/noscord.js/blob/main/TODO.md#:~:text=fix%20client.command())
+## [( WARNING: This method is currently broken and is being looked into )](https://github.com/paigeroid/noscord.js/blob/main/TODO.md#:~:text=fix%20client.command())
 
 method that creates slash commands<br>
 arguments: 
