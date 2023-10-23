@@ -7,6 +7,8 @@ commands.create("ping", "replies with pong", (ctx) => {
 });
 ```
 
+### [source](https://github.com/paigeroid/noscord.js/tree/main/src/Services/CommandService)
+
 <br>
 
 | <h3>Properties</h3> | <h3>Methods</h3> | <h3>Classes</h3> |
