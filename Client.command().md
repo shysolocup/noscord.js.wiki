@@ -8,41 +8,35 @@ arguments:
 <br>
 
 returns:
-- context: interaction for the command
-- command: command info
+- context: interaction and info for the command
 
 <br><br>
 
 ```js
-client.command("test1", "first test command", (ctx, cmd) => {
+client.command("test1", "first test command", (ctx) => {
     ctx.reply("this is a test command!");
 });
 
 
-client.command({ name: "test2", desc: "second test command"}, (ctx, cmd) => {
+client.command({ name: "test2", desc: "second test command"}, (ctx) => {
     ctx.reply("this is a test command!");
 });
 
 
 
-let options = [{
-    name: "user", 
-    desc: "a user", 
-    type: "user", 
-    required: true 
-}];
+let options = [{ name: "user", desc: "a user", type: "user", required: true }];
 
 
 
-client.command("test3", "third test command", options, (ctx, cmd) => {
-    let userId = cmd.args[0].value;
+client.command("test3", "third test command", options, (ctx) => {
+    let userId = ctx.args[0].value;
 
     ctx.reply(`Hi <@${userId}>!`);
 });
 
 
-client.command({ name: "test4", desc: "fourth test command", options: options }, (ctx, cmd) => {
-    let userId = cmd.args[0].value;
+client.command({ name: "test4", desc: "fourth test command", options: options }, (ctx) => {
+    let userId = ctx.args[0].value;
 
     ctx.reply(`Hi <@${userId}>!`);
 });
