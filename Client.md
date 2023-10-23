@@ -1,3 +1,7 @@
+[source](https://github.com/paigeroid/noscord.js/tree/main/src/Client)
+
+<br>
+
 ```js
 const { Client } = require('noscord.js');
 
