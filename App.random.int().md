@@ -8,5 +8,7 @@ arguments:
 app.random.int(1, 5);
 ```
 
+### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/AppService/custard/random.js)
+
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
