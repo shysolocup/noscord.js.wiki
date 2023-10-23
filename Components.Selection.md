@@ -7,13 +7,13 @@ let button = new Selection({
         {
             label: "True",
             value: "true",
-            description: "if the answer is true"
+            desc: "if the answer is true"
         },
 
         {
             label: "False",
             value: "false",
-            description: "if the answer is false"
+            desc: "if the answer is false"
         }
     ]
 });
