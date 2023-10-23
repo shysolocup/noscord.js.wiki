@@ -5,6 +5,8 @@ let event = new events.Event();
 client.events.push("name", event);
 ```
 
+### [source](https://github.com/paigeroid/noscord.js/tree/main/src/Services/EventService)
+
 <br>
 
 | <h3>Properties</h3> | <h3>Methods</h3> | <h3>Classes</h3> |
