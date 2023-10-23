@@ -10,6 +10,8 @@ arguments:
 returns:
 - context: interaction and info for the command
 
+### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/CommandService/custard/create.js)
+
 <br><br>
 
 ```js
