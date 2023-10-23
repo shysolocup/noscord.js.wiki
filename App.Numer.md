@@ -12,7 +12,9 @@ arguments:
     value: String,
     raw: Number,
     currency: Any,
-    round: Number
+    round: Number,
+    even: Boolean,
+    odd: Boolean
 }
 ```
 
