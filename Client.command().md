@@ -1,6 +1,6 @@
 ## [( WARNING: This method is currently broken and is being looked into )](https://github.com/paigeroid/noscord.js/blob/main/TODO.md#:~:text=fix%20client.command())
 
-method that creates slash commands<br>
+method that creates slash commands from the client<br>
 arguments: 
 - name/data `String/Object`: first argument can either be the name or an object with data
 - ?description `String`
