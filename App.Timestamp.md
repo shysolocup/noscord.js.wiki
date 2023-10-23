@@ -9,7 +9,7 @@ let timestamp = new Timestamp();
 
 
 let embed = new client.Embed({
-    description: `this was sent ${timestamp.relative}`,
+    description: `this was sent ${timestamp.relative} with a latency of ${timestamp.latency(message)}`,
     timestamp: timestamp.embed,
     footer: "sent at"
 });
