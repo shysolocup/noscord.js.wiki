@@ -6,6 +6,8 @@ let typed = new types.Message;
 await typed.apply(msg);
 ```
 
+### [source](https://github.com/paigeroid/noscord.js/tree/main/src/Services/TypeService)
+
 <br>
 
 | <h3>Types</h3> |
