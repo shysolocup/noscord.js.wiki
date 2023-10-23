@@ -13,6 +13,8 @@ let row = new Row([
 ]);
 ```
 
+### [source](https://github.com/paigeroid/noscord.js/tree/main/src/Services/ComponentService)
+
 <br>
 
 | <h3>Classes</h3> |
