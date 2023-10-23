@@ -15,6 +15,8 @@ let embed = new client.Embed({
 });
 ```
 
+### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/AppService/custard/Timestamp.js)
+
 <br>
 
 NOTE: examples provided by [LeviSnoot/discord-timestamps.md](https://gist.github.com/LeviSnoot/d9147767abeef2f770e9ddcd91eb85aa)
