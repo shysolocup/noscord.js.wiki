@@ -1,12 +1,11 @@
-### [source](https://github.com/paigeroid/noscord.js/tree/main/src/Client)
-
-<br>
-
 ```js
 const { Client } = require('noscord.js');
 
 const client = new Client({ intents: /* intents here */ });
 ```
+
+### [source](https://github.com/paigeroid/noscord.js/tree/main/src/Client)
+
 
 <br>
 
