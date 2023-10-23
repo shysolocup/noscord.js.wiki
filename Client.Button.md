@@ -7,4 +7,6 @@ let button = new client.Button({
 });
 ```
 
+### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/ComponentService/components/Button.js)
+
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
