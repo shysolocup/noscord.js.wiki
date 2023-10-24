@@ -1,4 +1,5 @@
-method that responds to button press events<br>
+listens and responds to button press events<br>
+type: `Function`<br><br>
 arguments: 
 - ?id `String`: optional button id
 - action `Function`
