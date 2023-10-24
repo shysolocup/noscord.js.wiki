@@ -1,5 +1,5 @@
 logs out of the bot<br>
-type: `Function`<br><br>
+type: `Function`<br>
 <br>
 
 ```js
