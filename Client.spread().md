@@ -1,4 +1,4 @@
-method that spreads out data over another directory if you want to have commands in a separate folder<br>
+spreads out data over another directory if you want to have commands in a separate folder<br>
 type: `Function`<br><br>
 arguments:
 - directory `String`
