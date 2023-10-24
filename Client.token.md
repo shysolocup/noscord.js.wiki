@@ -1,6 +1,7 @@
 (NOTE: only available after logging in)<br>
 
-the token for the bot<br><br>
+the token for the bot<br>
+type: `String`<br><br>
 ```js
 client.token
 ```
