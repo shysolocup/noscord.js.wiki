@@ -1,5 +1,6 @@
-method that responds to command ran events<br>
+listens and responds to when a commmand is ran<br>
 only responds to the bot's commands unfortunately<br><br>
+type: `Function`<br><br>
 arguments: 
 - ?name `String`: optional command name
 - action `Function`
