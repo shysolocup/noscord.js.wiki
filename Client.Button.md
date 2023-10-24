@@ -1,4 +1,5 @@
-creates a new button<br><br>
+creates a new button<br>
+type: `AeplSubClass`<br><br>
 ```js
 let button = new client.Button({
     id: "true",
