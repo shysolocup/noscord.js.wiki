@@ -1,4 +1,5 @@
-creates a new action row<br><br>
+creates a new action row<br>
+type: `AeplSubClass`<br><br>
 ```js
 let row = new client.Row([
     new client.Button({ id: "true", label: "True", style: "success" }),
