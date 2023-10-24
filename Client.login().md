@@ -1,4 +1,4 @@
-method for logging into the bot<br>
+logs into the bot with a token<br>
 type: `Function`<br><br>
 arguments: 
 - token `String`
