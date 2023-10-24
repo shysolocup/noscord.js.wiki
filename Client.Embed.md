@@ -1,4 +1,5 @@
-creates a new embed<br><br>
+creates a new embed<br>
+type: `AeplSubClass`<br><br>
 ```js
 let embed = new client.Embed({
     title: "Example",
