@@ -1,4 +1,5 @@
-creates a new select menu<br><br>
+creates a new select menu<br>
+type: `AeplSubClass`<br><br>
 ```js
 let button = new client.Selection({
     id: "question",
