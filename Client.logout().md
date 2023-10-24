@@ -1,4 +1,5 @@
-method for logging out of the bot<br>
+logs out of the bot<br>
+type: `Function`<br><br>
 <br>
 
 ```js
