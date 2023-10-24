@@ -1,4 +1,5 @@
-method to imports services<br>
+imports services dynamically<br>
+type: `Function`<br><br>
 it has a pretty convenient syntax where you can mix and match arrays and objects to change the names<br>
 import automatically defines the services you import under the name you set, if none are given it defaults to their nicknames<br><br>
 ```js
