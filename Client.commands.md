@@ -1,4 +1,5 @@
-the client's command storage<br><br>
+the client's command storage<br>
+type: `Object`<br><br>
 ```js
 client.commands
 ```
