@@ -1,4 +1,5 @@
-the client's event storage<br><br>
+the client's event storage<br>
+type: `Object`<br><br>
 ```js
 client.events
 ```
