@@ -1,4 +1,5 @@
-method for removing event listeners<br>
+removes event listeners<br>
+type: `Function`<br><br>
 arguments: 
 - event/events `String/Array`
 - action `Function`
