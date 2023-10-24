@@ -1,4 +1,5 @@
-object with the client's types<br><br>
+object with the client's types<br>
+type: `Object`<br><br>
 ```js
 client.types
 ```
