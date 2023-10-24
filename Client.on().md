@@ -1,4 +1,5 @@
-method that responds to events<br>
+listens and responds to events<br>
+type: `Function`<br><br>
 arguments: 
 - event/events `String/Array`
 - action `Function`
