@@ -1,4 +1,5 @@
-method that responds to selection submit events<br>
+listens and responds to selection submit events<br>
+type: `Function`<br><br>
 arguments: 
 - ?id `String`: optional selection id
 - action `Function`
