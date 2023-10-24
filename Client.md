@@ -1,3 +1,4 @@
+type: `AeplClass`<br><br>
 ```js
 const { Client } = require('noscord.js');
 
