@@ -1,4 +1,5 @@
-method for restarting the bot<br>
+logs out then logs back in restarting the bot<br>
+type: `Function`<br>
 <br>
 
 ```js
