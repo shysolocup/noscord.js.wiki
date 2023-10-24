@@ -1,6 +1,7 @@
 (NOTE: only available after logging in)<br>
 
-the client's user info<br><br>
+the client's user info<br>
+type: `ClientUser`<br><br>
 ```js
 client.user
 ```
