@@ -1,4 +1,5 @@
-object containing the client's services<br><br>
+object containing the client's services<br>
+type: `Object`<br><br>
 ```js
 client.services
 ```
