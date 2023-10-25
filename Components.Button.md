@@ -1,4 +1,5 @@
-creates a new button<br><br>
+creates a new raw button<br>
+type: `AeplSubClass`<br><br>
 ```js
 let button = new Button({
     id: "true",
