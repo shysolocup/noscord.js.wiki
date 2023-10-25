@@ -1,4 +1,5 @@
-object containing all of the Discord.JS events<br><br>
+object containing all of the Discord.JS events<br>
+type: `Object`<br><br>
 ```js
 await client._defEvents
 ```
