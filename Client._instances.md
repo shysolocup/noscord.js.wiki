@@ -1,4 +1,5 @@
-list of client instances<br><br>
+list of client instances<br>
+type: `Soup`<br><br>
 ```js
 client._instances
 ```
