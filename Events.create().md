@@ -1,4 +1,5 @@
-creates a new event<br><br>
+creates a new event<br>
+type: `Function`<br><br>
 ```js
 let event = events.create();
 client.events.push("name", event);
