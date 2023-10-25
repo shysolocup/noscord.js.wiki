@@ -1,4 +1,5 @@
-creates a new event<br><br>
+creates a new event<br>
+type: `AeplSubClass`<br>
 ```js
 let event = new events.Event();
 client.events.push("name", event);
