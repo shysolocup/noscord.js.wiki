@@ -1,4 +1,5 @@
-object containing all of the Discord.JS permissions<br><br>
+object containing all of the Discord.JS permissions<br>
+type: `Object`<br><br>
 ```js
 await client._defPerms
 ```
