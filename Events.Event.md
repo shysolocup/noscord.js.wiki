@@ -1,5 +1,5 @@
 creates a new event<br>
-type: `AeplSubClass`<br>
+type: `AeplSubClass`<br><br>
 ```js
 let event = new events.Event();
 client.events.push("name", event);
