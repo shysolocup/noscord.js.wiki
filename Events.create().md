@@ -1,5 +1,5 @@
 creates a new event<br>
-type: `AeplFunction`<br><br>
+type: `Function`<br><br>
 ```js
 let event = events.create();
 client.events.push("name", event);
