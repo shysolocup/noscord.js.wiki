@@ -1,3 +1,6 @@
+handles and stores event-related stuff<br>
+type: `AeplSubClass`<br>
+
 ```js
 client.import("events");
 
