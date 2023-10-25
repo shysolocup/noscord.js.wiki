@@ -8,10 +8,19 @@ arguments:
 
 
 ```js
-let row = new Row([
-    new Button({ id: "true", label: "True", style: "success" }),
-    new Button({ id: "false", label: "False", style: "danger" }),
+let top = new Row([
+    new Button({ id: "answer_a", label: "A", style: "primary" }),
+    new Button({ id: "answer_b", label: "B", style: "primary" }),
 ]);
+
+
+let bottom = new Row([
+    new Button({ id: "answer_c", label: "C", style: "primary" }),
+    new Button({ id: "answer_d", label: "D", style: "primary" }),
+]);
+
+
+message.reply({ components: [top, bottom] });
 ```
 
 ### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/ComponentService/components/Row.js)
