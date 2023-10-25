@@ -4,6 +4,6 @@ type: `Object`<br><br>
 await client._defEvents
 ```
 
-### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Client/index.js)
+### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/EventService/_deflist.js)
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
