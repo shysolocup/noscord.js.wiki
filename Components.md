@@ -1,3 +1,6 @@
+section for creating and editing message components like embeds, buttons, select menus, and action rows<br>
+type: `AeplSubClass`<br>
+
 ```js
 client.import("components");
 
