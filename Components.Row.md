@@ -1,5 +1,12 @@
 creates a new raw action row<br>
 type: `AeplSubClass`<br><br>
+
+arguments:
+- components `Array`
+
+<br>
+
+
 ```js
 let row = new Row([
     new Button({ id: "true", label: "True", style: "success" }),
