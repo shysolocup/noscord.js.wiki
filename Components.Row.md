@@ -1,4 +1,5 @@
-creates a new action row<br><br>
+creates a new raw action row<br>
+type: `AeplSubClass`<br><br>
 ```js
 let row = new Row([
     new Button({ id: "true", label: "True", style: "success" }),
