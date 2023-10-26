@@ -3,7 +3,7 @@ type: `String`<br>
 
 ```js
 let embed = new Embed({
-    title: "Example"
+    title: "Example",
     url: "https://npmjs.com/package/noscord.js"
 });
 ```
