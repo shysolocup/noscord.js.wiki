@@ -17,9 +17,13 @@ let embed = new Embed({
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Components.Embed.title) title |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Components.Embed.header) header |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Components.Embed.description) description |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Components.Embed.footer) footer |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Components.Embed.image) image |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Components.Embed.thumbnail) thumbnail |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Components.Embed.fields) fields |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Components.Embed.color) color |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Components.Embed.footer) footer |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Components.Embed.author) author |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Components.Embed.url) url |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Components.Embed.timestamp) timestamp |
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Components) </h1>
