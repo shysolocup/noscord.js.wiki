@@ -3,7 +3,7 @@ type: `String`<br>
 
 ```js
 let embed = new Embed({
-   description: "example description"
+    description: "example description"
 });
 ```
 
