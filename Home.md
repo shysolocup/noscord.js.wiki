@@ -1,7 +1,8 @@
 # [noscord.JS Docs](https://youtu.be/dQw4w9WgXcQ)
 a hub for noscord.JS development information, most things will appear here.. eventually<br>
 
-almost everything in the package is built off of [aepl](https://npmjs.com/package/aepl) so there are various ways of modding and stuff for you to use if you wish
+almost everything in the package is built off of [aepl](https://npmjs.com/package/aepl) so there are various ways<br>
+of modding and stuff for you to use if you wish
 
 <br>
 
