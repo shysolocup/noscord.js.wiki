@@ -7,7 +7,7 @@ NOTE:
 
 ```js
 let embed = new Embed({
-   title: "Example"
+    title: "Example"
 });
 ```
 
