@@ -1,4 +1,4 @@
-header added onto the start of the description<br>
+headers are added onto the start of the description<br>
 - the available sizes are 1 (#), 2 (##), and 3 (###)
 - if no size is provided it defaults to 1<br><br>
 
