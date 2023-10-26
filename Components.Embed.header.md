@@ -12,12 +12,12 @@ parts:
 
 ```js
 let a = new Embed({
-   header: { text: "Example", size: 1 }
+    header: { text: "Example", size: 1 }
 });
 
 
 let b = new Embed({
-   header: "Example"
+    header: "Example"
 });
 ```
 
