@@ -3,7 +3,7 @@ type: `String`<br>
 <br>
 
 ```js
-let Button = new Button({
+let button = new Button({
     label: "Example"
 });
 ```
