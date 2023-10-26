@@ -1,6 +1,10 @@
 formats field line stuff<br>
 type: `Function`<br>
 
+arguments:
+- fields `Array`
+
+<br>
 
 
 ```js
