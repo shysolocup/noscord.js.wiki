@@ -1,5 +1,5 @@
 footer for the embed, usually used for extra info or a stat<br>
-type: `String or Object`<br>
+type: `String/Object`<br>
 NOTE:
 - footers can't use things like timestamps or headers<br>
 
