@@ -1,4 +1,4 @@
-thumbnail image for the embed that sits off to the right<br>
+thumbnail image for the embed that sits off to the right, accepts urls or attachments<br>
 type: `String`<br>
 
 <br>
