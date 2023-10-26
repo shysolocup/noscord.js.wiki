@@ -1,5 +1,5 @@
 # [noscord.JS Docs](https://youtu.be/dQw4w9WgXcQ)
-a hub for noscord.JS development information, most things will appear here.. eventually.. when I get around to adding them<br><br>
+a hub for noscord.JS development information, most things will appear here.. eventually.. when I get around to itbr><br>
 
 almost everything in the package is built off of [aepl](https://npmjs.com/package/aepl) and [stews](https://npmjs.com/package/stews) so there are various ways of modding<br>
 and stuff for you to use if you wish
