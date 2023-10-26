@@ -3,8 +3,7 @@ a hub for noscord.JS development information, most things will appear here.. eve
 
 almost everything in the package is built off of [aepl](https://npmjs.com/package/aepl) so there are various ways of modding<br>
 and stuff for you to use if you wish
-
-<br>
+<br><br>
 
 ### Installation
 ```console
