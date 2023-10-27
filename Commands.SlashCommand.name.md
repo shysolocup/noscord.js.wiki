@@ -3,7 +3,6 @@ type: `String`<br><br>
 ```js
 commands.create("example");
 
-
 commands.create({ name: "example" });
 ```
 
