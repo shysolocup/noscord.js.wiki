@@ -1,5 +1,5 @@
 the client's event storage<br>
-type: `Object`<br><br>
+type: `Soup`<br><br>
 ```js
 events.list;
 ```
