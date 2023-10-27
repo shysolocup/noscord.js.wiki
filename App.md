@@ -26,6 +26,11 @@ app.random.int(1, 5);
 app.random.choice([ "a, "b", "c" ])
 
 
+// genCode
+app.genCode(); // 28a2y
+app.genCode(9); 52j2r3j5s
+
+
 // sleep
 await app.sleep("5s");
 
