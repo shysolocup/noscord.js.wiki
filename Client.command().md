@@ -1,5 +1,3 @@
-## [( WARNING: This method is currently broken and is being looked into )](https://github.com/paigeroid/noscord.js/blob/main/TODO.md#:~:text=fix%20client.command())
-
 creates slash commands from the client<br>
 type: `Function`<br><br>
 arguments: 
