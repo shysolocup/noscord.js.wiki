@@ -8,6 +8,10 @@ arguments:
 <br>
 
 ```js
+new Numer(2500); // "2,500"
+```
+
+```js
 {
     value: String,
     raw: Number,
