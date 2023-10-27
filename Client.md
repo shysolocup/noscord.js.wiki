@@ -18,7 +18,7 @@ const client = new Client({ intents: /* intents here */ });
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.events) events | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.restart()) restart() | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.Selection) Selection | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client._defPerms) _defPerms |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.services) services | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.on()) on() | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.Row) Row | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client._custPerms) _custPerms |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.types) types | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.off()) off() | | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client._instances) _instances |
-| | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.onPress()) onPress()  | | |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.spreads) spreads | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.onPress()) onPress()  | | |
 | | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.onSubmit()) onSubmit() | | |
 | | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.onCommand()) onCommand() | | |
 | | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.command()) command() | | |
