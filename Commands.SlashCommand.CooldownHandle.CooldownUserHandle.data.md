@@ -1,4 +1,4 @@
-all cooldown data (same as CooldownHandle.data)<br>
+all cooldown data (same as [CooldownHandle.data](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.data))<br>
 type: `Soup`<br><br>
 
 ```js
