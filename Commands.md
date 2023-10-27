@@ -1,3 +1,6 @@
+section for creating and slash commands<br>
+type: `AeplSubClass`<br>
+
 ```js
 client.import("commands");
 
