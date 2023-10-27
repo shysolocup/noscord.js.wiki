@@ -1,7 +1,7 @@
 creates a new select menu<br>
 type: `AeplSubClass`<br><br>
 ```js
-let button = new client.Selection({
+let selection = new client.Selection({
     id: "question",
     label: "True/False",
     options: [
