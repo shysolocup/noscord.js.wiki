@@ -17,7 +17,7 @@ let embed = new client.Embed({
 });
 ```
 
-### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/AppService/custard/Timestamp.js)
+### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/UtilService/custard/Timestamp.js)
 
 <br>
 
@@ -39,4 +39,4 @@ NOTE: examples provided by [LeviSnoot/discord-timestamps.md](https://gist.github
 | long | `Wednesday, November 28, 2018 9:01 AM` | `<t:1543392060:F>` |
 
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/App) </h1>
+<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Util) </h1>
