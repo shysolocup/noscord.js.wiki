@@ -22,6 +22,6 @@ new Numer(2500); // "2,500"
 }
 ```
 
-### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/AppService/custard/Numer.js)
+### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/UtilService/custard/Numer.js)
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/App) </h1>
+<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Util) </h1>
