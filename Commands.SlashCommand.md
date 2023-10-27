@@ -18,7 +18,7 @@ new commands.SlashCommand(info, data);
 | <h3>Properties<h3> | <h3>Classes</h3> |
 | - | - |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.name) name | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle) CooldownHandle |
-[🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.description) description | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownUserHandle) CooldownUserHandle |
+[🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.description) description |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.options) options | |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.cooldown) cooldown | |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.nsfw) nsfw | |
