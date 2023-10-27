@@ -8,3 +8,5 @@ commands.create({ name: "example4", desc: "example desc", cooldown: "5s" });
 ```
 
 ### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/CommandService/custard/CooldownHandle.js)
+
+<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Guides) </h1>
