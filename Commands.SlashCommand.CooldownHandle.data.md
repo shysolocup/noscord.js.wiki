@@ -1,6 +1,10 @@
 cooldown data where user handles are stored<br>
 type: `Soup`<br><br>
 
+```js
+command.cooldown.data;
+```
+
 ### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/CommandService/custard/CooldownHandle.js)
 
 
