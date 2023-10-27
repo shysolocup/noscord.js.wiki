@@ -19,4 +19,4 @@ components._fieldForm([
 
 ### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/ComponentService/custard/_fieldForm.js)
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Components.Button) </h1>
+<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Components) </h1>
