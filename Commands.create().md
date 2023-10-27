@@ -1,4 +1,5 @@
-method that creates slash commands<br>
+creates slash commands<br>
+type: `Function`<br><br>
 arguments: 
 - name/data `String/Object`: first argument can either be the name or an object with data
 - ?description `String`
@@ -31,7 +32,7 @@ let options = [{ name: "user", desc: "a user", type: "user", required: true }];
 
 
 
-commands.create("test3", "third test command", options, (ctx) => {
+command.create("test3", "third test command", options, (ctx) => {
     let userId = ctx.args[0].value;
     ctx.reply(`Hi <@${userId}>!`);
 });
