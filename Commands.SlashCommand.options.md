@@ -8,9 +8,9 @@ let options = [
 ];
 
 
-commands.create("example", "example desc", options);
+commands.create("example1", "example desc", options);
 
-commands.create({ name: "example", desc: "example desc", options: options });
+commands.create({ name: "example2", desc: "example desc", options: options });
 ```
 
 ### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/CommandService/custard/SlashCommand.js)
