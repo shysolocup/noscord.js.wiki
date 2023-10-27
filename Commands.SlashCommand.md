@@ -1,4 +1,6 @@
 slash command builder type that formats all the command info<br>
+type: `AeplSubClass`<br>
+
 arguments:
 - info
 - data
