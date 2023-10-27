@@ -1,3 +1,6 @@
+section for creating addons to be imported<br>
+type: `AeplSubClass`<br>
+
 ```js
 client.import("addons");
 
