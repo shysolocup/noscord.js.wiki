@@ -4,7 +4,7 @@ type: `Array`<br><br>
 ```js
 let options = [
     { name: "user", desc: "test user", type: "user", required: true },
-    { name: "boolean", desc: "test bool", type: "bool", required: false },
+    { name: "boolean", desc: "test bool", type: "bool", required: false }
 ];
 
 
