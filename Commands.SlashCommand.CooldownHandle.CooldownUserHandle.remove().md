@@ -7,7 +7,7 @@ let handler = command.cooldown.get(user);
 handler.remove();
 ```
 
-### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/CommandService/custard/CooldownHandle.js)
+### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/CommandService/custard/CooldownUserHandle.js)
 
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle) </h1>
