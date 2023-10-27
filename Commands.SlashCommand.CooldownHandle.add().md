@@ -7,7 +7,7 @@ arguments:
 <br>
 
 ```js
-command.cooldown.data;
+command.cooldown.add(user);
 ```
 
 ### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/CommandService/custard/CooldownHandle.js)
