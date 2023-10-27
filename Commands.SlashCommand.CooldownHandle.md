@@ -15,7 +15,7 @@ new command.CooldownHandle(time);
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.data) data | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.add()) add() |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.active) active | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.remove()) remove() |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.time) time | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.get()) get() |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.timeMs) timeMs |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.timeMs) timeMs | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.wipe()) wipe() |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.timestamp) timestamp |
 
 
