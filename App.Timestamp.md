@@ -26,6 +26,8 @@ NOTE: examples provided by [LeviSnoot/discord-timestamps.md](https://gist.github
 
 | <h3> Property </h3> | <h3> Showcase </h3> | <h3> Syntax </h3> |
 | - | - | - |
+| date | None | `2018-11-28T09:01:00.000Z` |
+| now | None | `1698425091743` |
 | embed | `3 years ago` | `2018-11-28T09:01:00.000Z` |
 | default | `November 28, 2018 9:01 AM` | `<t:1543392060>` |
 | relative | `3 years ago` | `<t:1543392060:R>` |
