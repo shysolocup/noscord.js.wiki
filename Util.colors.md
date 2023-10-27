@@ -1,9 +1,9 @@
 object of color hex codes<br><br>
 ```js
-client.colors
+util.colors
 ```
 
-### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/AppService/custard/colors.js)
+### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/UtilService/custard/colors.js)
 
 | Name | Hex |
 | - | - |
@@ -40,4 +40,4 @@ client.colors
 | water | #2F99E3 |
 
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/App) </h1>
+<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Util) </h1>
