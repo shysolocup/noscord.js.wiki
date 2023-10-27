@@ -1,4 +1,6 @@
 spreads out data over another directory if you want to have commands in a separate folder<br>
+spreading is the first thing that the client does after logging in<br>
+spread tasks are stored in [Client.spreads](https://github.com/paigeroid/noscord.js/wiki/Client.spreads)<br>
 type: `Function`<br><br>
 arguments:
 - directory `String`
