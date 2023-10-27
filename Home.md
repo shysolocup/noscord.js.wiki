@@ -15,6 +15,10 @@ npm i paigeroid/noscord.js
 
 <br>
 
+### [Guides](https://github.com/paigeroid/noscord.js/wiki/Guides)
+
+<br>
+
 | | | | | |
 | - | - | - | - | - |
 | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Client) Client </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Events) Events </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Users) Users </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Messages) Messages </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Guilds) Guilds </b> |
