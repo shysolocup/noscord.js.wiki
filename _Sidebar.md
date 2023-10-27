@@ -1,5 +1,6 @@
 # [noscord.JS docs](https://youtu.be/dQw4w9WgXcQ)
 ## [Home](https://github.com/paigeroid/noscord.js/wiki)
+## [Guides](https://github.com/paigeroid/noscord.js/wiki/Guides)
 | | |
 | - | - |
 | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Client) Client </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Events) Events </b> |
