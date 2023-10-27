@@ -20,6 +20,7 @@ new commands.SlashCommand(info, data);
     name: String,
     description: String,
     options: Array,
+    cooldown: CooldownHandle,
     nsfw: Boolean,
 
     data: Function
