@@ -12,14 +12,14 @@ new command.cooldown.CooldownUserHandle(user);
 
 | <h3>Properties</h3> | <h3>Methods</h3> |
 | - | - |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.user) user | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.remove()) remove() |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.time) time |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.timeMs) timeMs |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.remaining) remaining |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.start) start |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.end) end |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.timeout) timeout |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.data) data |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.CooldownUserHandle.user) user | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.CooldownUserHandle.remove()) remove() |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.CooldownUserHandle.time) time |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.CooldownUserHandle.timeMs) timeMs |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.CooldownUserHandle.remaining) remaining |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.CooldownUserHandle.start) start |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.CooldownUserHandle.end) end |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.CooldownUserHandle.timeout) timeout |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.CooldownUserHandle.data) data |
 
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle) </h1>
