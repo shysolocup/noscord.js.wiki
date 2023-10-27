@@ -1,10 +1,10 @@
-minimum options the user can select<br>
+minimum number of options the user can select<br>
 type: `Number`<br>
 <br>
 
 ```js
 let selection = new Selection({
-    min: 1
+    min: 2
 });
 ```
 
