@@ -17,6 +17,6 @@ commands.create("ping", "replies with pong", (ctx) => {
 | <h3>Properties</h3> | <h3>Methods</h3> | <h3>Classes</h3> |
 | - | - | - |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.list) list | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.create()) create() | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand) SlashCommand |
-| | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.optionType()) optionType() | |
+| | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.optionType()) optionType() | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.CooldownHandle) CooldownHandle |
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki) </h1>
