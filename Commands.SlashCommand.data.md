@@ -1,5 +1,6 @@
-data for the slash command when it is ran<br>
-the data is always the last thing in the arguments for the command<br>
+function data for the slash command that's fired off when it is ran<br>
+the data is always the last argument given<br>
+
 type: `Function`<br><br>
 ```js
 commands.create("example1", "example desc", (ctx) => {
