@@ -1,4 +1,4 @@
-how long the cooldown is<br>
+how long the cooldown is in seconds<br>
 type: `Number`<br><br>
 
 ```js
