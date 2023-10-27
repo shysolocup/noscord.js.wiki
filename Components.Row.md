@@ -1,11 +1,6 @@
 creates a new raw action row<br>
 type: `AeplSubClass`<br><br>
 
-arguments:
-- components `Array`
-
-<br>
-
 
 ```js
 let top = new Row([
