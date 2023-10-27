@@ -1,5 +1,5 @@
 object containing the client's services<br>
-type: `Object`<br><br>
+type: `Soup`<br><br>
 ```js
 client.services
 ```
