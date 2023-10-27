@@ -1,5 +1,5 @@
 the client's command storage<br>
-type: `Object`<br><br>
+type: `Soup`<br><br>
 ```js
 client.commands
 ```
