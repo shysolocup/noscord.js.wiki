@@ -1,8 +1,15 @@
-wipes all users in the handler<br>
+gets a user from the handler<br>
 type: `Function`<br><br>
 
+arguments:
+- user `User/String`
+
+<br>
+
 ```js
-command.cooldown.wipe();
+command.cooldown.get(user);
+
+command.cooldown.get(user.id);
 ```
 
 ### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/CommandService/custard/CooldownHandle.js)
