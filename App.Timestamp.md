@@ -1,4 +1,6 @@
 creates a new timestamp<br>
+type: `AeplSubClass`<br>
+
 arguments:
 - ?date `Date`
 
