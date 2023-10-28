@@ -1,5 +1,5 @@
 varying timestamp that gets the current time and adds how long the cooldown is<br>
-type: [`Timestamp`](https://github.com/paigeroid/noscord.js/wiki/App.Timestamp)<br><br>
+type: [`Timestamp`](https://github.com/paigeroid/noscord.js/wiki/Util.Timestamp)<br><br>
 
 ```js
 command.cooldown.timestamp;
