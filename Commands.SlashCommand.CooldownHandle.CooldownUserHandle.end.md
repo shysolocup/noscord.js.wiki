@@ -1,5 +1,5 @@
 timestamp of when the cooldown will end<br>
-type: [`Timestamp`](https://github.com/paigeroid/noscord.js/wiki/App.Timestamp)<br><br>
+type: [`Timestamp`](https://github.com/paigeroid/noscord.js/wiki/Util.Timestamp)<br><br>
 
 ```js
 let handle = command.cooldown.get(user);
