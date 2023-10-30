@@ -1,7 +1,11 @@
-the current page it's on<br>
+current page it's on<br>
 type: `Any`<br><br>
 ```js
-let pad = new util.Pad(2, [ "a", "b", "c", "d" ]);
+let pad = new util.Pad(2, [ 
+    "a", "b", // page 1
+    "c", "d", // page 2
+    "e", "f" // page 3
+]);
 
 pad.current; // [ "a", "b" ]
 ```
