@@ -28,6 +28,7 @@ type: `AeplSubClass`<br>
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.system) system |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.edtiable) editable |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.deletable) deletable |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.purgable) purgable |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.pinnable) pinnable |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.pinned) pinned |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.tts) tts |
