@@ -1,4 +1,4 @@
-all entries<br>
+all entries inside of the pad<br>
 type: `Soup`<br><br>
 ```js
 let pad = new util.Pad(2, [ 
