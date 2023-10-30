@@ -16,5 +16,6 @@ client.import("util");
 | | [🛈](https://github.com/paigeroid/noscord.js/wiki/Util.sleep()) sleep() | [🛈](https://github.com/paigeroid/noscord.js/wiki/Util.Pad) Pad |
 | | [🛈](https://github.com/paigeroid/noscord.js/wiki/Util.numer()) numer() | |
 | | [🛈](https://github.com/paigeroid/noscord.js/wiki/Util.pad()) pad() | |
+| | [🛈](https://github.com/paigeroid/noscord.js/wiki/Util.snowflake()) snowflake() | |
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki) </h1>
