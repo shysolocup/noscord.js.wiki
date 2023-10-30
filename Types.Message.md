@@ -1,4 +1,4 @@
-type for a message/reply<br>
+base message type for sending, replying, and editing<br>
 type: `AeplSubClass`<br>
 
 ### [source](https://github.com/paigeroid/noscord.js/tree/main/src/Services/TypeService/types/Message)
