@@ -1,3 +1,6 @@
+section for different types used in the package<br>
+type: `AeplSubClass`<br>
+
 ```js
 client.import("types");
 
