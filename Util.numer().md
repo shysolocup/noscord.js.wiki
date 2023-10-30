@@ -1,4 +1,5 @@
 creates a formatted number<br>
+type: `Function`<br><br>
 arguments:
 - number `Number`
 - settings `Object`
