@@ -1,4 +1,5 @@
 random stuff<br>
+type: `Object`<br>
 ```js
 util.random.int(1, 5);
 
