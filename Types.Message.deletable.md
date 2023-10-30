@@ -2,7 +2,7 @@ if the message can be deleted<br>
 type: `Boolean`<br><br>
 ```js
 client.on("send", (ctx) => {
-    ctx.deleteable;
+    ctx.deletable;
 });
 ```
 
