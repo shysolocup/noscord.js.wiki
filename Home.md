@@ -5,13 +5,16 @@ almost everything in the package is built off of [aepl](https://npmjs.com/packag
 and stuff for you to use if you wish
 <br><br>
 
-### Installation
-```console
-npm i noscord.js
-```
-```console
-npm i paigeroid/noscord.js
-```
+### Installations
+> the stable release versions are published on npm:
+> ```console
+> npm i noscord.js
+> ```
+
+> dev versions with experimental features are here on github:
+> ```console
+> npm i paigeroid/noscord.js
+> ```
 
 <br>
 
