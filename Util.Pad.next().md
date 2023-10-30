@@ -13,12 +13,12 @@ let pad = new util.Pad(2, [
 
 pad.current; // [ "a", "b" ]
 
-pad.next();
 
+pad.next();
 pad.current; // [ "c", "d" ]
 
-pad.next();
 
+pad.next();
 pad.current; // [ "a", "b" ]
 ```
 
