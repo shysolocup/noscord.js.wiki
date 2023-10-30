@@ -10,7 +10,6 @@ type: `AeplSubClass`<br>
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.GlueHandler.client) client | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.GlueHandler.init()) init() |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.GlueHandler.types) types |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.GlueHandler._base) _base |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.GlueHandler.events) events |
 
 <br>
 
