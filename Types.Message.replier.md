@@ -1,4 +1,4 @@
-message that it's replying to (if it's a reply)<br>
+reference message that it's replying to (if it's a reply)<br>
 type: [`Message`](https://github.com/paigeroid/noscord.js/wiki/Types.Message)<br><br>
 ```js
 client.on("reply", (ctx) => {
