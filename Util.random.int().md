@@ -1,4 +1,5 @@
 method for generating random numbers<br>
+type: `Function`<br><br>
 arguments: 
 - minimum `Number`
 - maximum `Number`
