@@ -1,5 +1,5 @@
 the client's base Discord.JS client<br>
-type: `Client`<br><br>
+type: `Base Client`<br><br>
 ```js
 client._base
 ```
