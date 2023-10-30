@@ -1,4 +1,5 @@
-object of color hex codes<br><br>
+object of color hex codes<br>
+type: `Soup`<br><br>
 ```js
 util.colors
 ```
