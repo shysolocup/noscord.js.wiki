@@ -1,4 +1,5 @@
 creates a formatted number<br>
+type: `AeplSubClass`<br><br>
 arguments:
 - formatted `String`
 - raw `Number`
