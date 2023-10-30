@@ -1,4 +1,4 @@
-the client<br>
+the base Discord.JS client<br>
 type: `Base Client`<br><br>
 ```js
 handler._base;
