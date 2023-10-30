@@ -15,6 +15,7 @@ client.events.push("name", event);
 | <h3>Properties</h3> | <h3>Methods</h3> | <h3>Classes</h3> |
 | - | - | - |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.list) list | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.create()) create() | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.Event) Event |
+| | | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.GlueHandler) GlueHandler |
 
 <br>
 
