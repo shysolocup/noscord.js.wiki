@@ -1,4 +1,4 @@
-goes to the next page, if it goes over it repeats back to page 1<br>
+goes to the next page, if it goes past the last page it repeats back to page 1<br>
 type: `Function`<br><br>
 arguments:
 - by `Number`: defaults to 1
