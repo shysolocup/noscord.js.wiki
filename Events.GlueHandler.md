@@ -13,4 +13,4 @@ type: `AeplSubClass`<br>
 
 <br>
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki) </h1>
+<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Events) </h1>
