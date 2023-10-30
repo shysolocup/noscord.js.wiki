@@ -1,4 +1,4 @@
-handles discord.js-tied events and acts as a middle-man between discord.js, the client, and the user<br>
+handles Discord.JS-tied events and acts as a middle-man between discord.js, the client, and the user<br>
 type: `AeplSubClass`<br>
 
 ### [source](https://github.com/paigeroid/noscord.js/tree/main/src/Services/EventService/glue)
