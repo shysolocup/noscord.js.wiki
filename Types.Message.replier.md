@@ -6,7 +6,7 @@ client.on("reply", (ctx) => {
 });
 ```
 
-### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/TypeService/types/Message/index.js)
+### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/TypeService/types/Message/custard/apply.js)
 
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Types.Message) </h1>
