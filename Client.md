@@ -2,7 +2,7 @@ type: `AeplClass`<br><br>
 ```js
 const { Client } = require('noscord.js');
 
-const client = new Client({ intents: /* intents here */ });
+const client = new Client();
 ```
 
 ### [source](https://github.com/paigeroid/noscord.js/tree/main/src/Client)
