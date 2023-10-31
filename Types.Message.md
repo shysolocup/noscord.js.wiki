@@ -25,7 +25,6 @@ type: `AeplSubClass`<br>
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.files) files |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.stickers) stickers |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.flags) flags |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.bot) bot |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.system) system |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.edtiable) editable |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.deletable) deletable |
