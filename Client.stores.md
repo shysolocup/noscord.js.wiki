@@ -1,7 +1,7 @@
 object containing the client's [stored items](https://github.com/paigeroid/noscord.js/wiki/Store)<br>
 type: `Soup`<br><br>
 ```js
-client.spreads
+client.stores
 ```
 ### [source](https://github.com/paigeroid/noscord.js/tree/main/src/Services/StorageService)
 
