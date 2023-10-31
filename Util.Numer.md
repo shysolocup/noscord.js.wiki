@@ -1,8 +1,11 @@
 creates a formatted number<br>
 type: `AeplSubClass`<br><br>
 arguments:
-- formatted `String`
-- raw `Number`
+- number `Number`
+- settings `Object`
+<br>
+
+settings:
 - currency `Any`
 - roundTo `Number`
 
