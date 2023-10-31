@@ -1,4 +1,4 @@
-creates a new event<br>
+creates a new template event<br>
 type: `Function`<br><br>
 ```js
 let event = events.create();
