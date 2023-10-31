@@ -3,6 +3,11 @@ type: `Function`<br><br>
 arguments:
 - number `Number`
 - settings `Object`
+<br>
+
+settings:
+- currency `Any`
+- roundTo `Number`
 
 <br>
 
