@@ -23,5 +23,6 @@ const client = new Client();
 | | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.onCommand()) onCommand() | | |
 | | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.command()) command() | | |
 | | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.spread()) spread() | | |
+| | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.max()) max() | | |
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki) </h1>
