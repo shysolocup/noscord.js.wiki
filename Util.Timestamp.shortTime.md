@@ -2,7 +2,7 @@ a short unix timestamp for times that only shows 0:00 AM/PM<br>
 type: `String`<br>
 
 ```js
-timestamp.relative;
+timestamp.shortTime;
 ```
 
 ### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/UtilService/custard/Timestamp.js)
