@@ -16,6 +16,7 @@ new command.cooldown.CooldownUserHandle(user);
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.CooldownUserHandle.time) time |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.CooldownUserHandle.timeMs) timeMs |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.CooldownUserHandle.remaining) remaining |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.CooldownUserHandle.remainingMs) remainingMs |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.CooldownUserHandle.start) start |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.CooldownUserHandle.end) end |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Commands.SlashCommand.CooldownHandle.CooldownUserHandle.timeout) timeout |
