@@ -19,7 +19,7 @@ event.fire(1, 2);
 
 | <h3>Properties</h3> | <h3>Methods</h3>
 | - | - |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.listeners) listeners | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.listen()) listen() |
-| | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.fire()) fire() |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.Event.listeners) listeners | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.Event.listen()) listen() |
+| | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.Event.fire()) fire() |
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Events) </h1>
