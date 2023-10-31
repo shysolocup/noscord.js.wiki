@@ -10,7 +10,7 @@ let button = new Button({
 
 <br>
 
-| Type | Bit |
+| Style | Bit |
 | - | - |
 | Primary | 1 |
 | Secondary | 2 |
