@@ -1,4 +1,4 @@
-a short unix timestamp for date and time that shows month dd, yyyy 0:00 AM<br>
+a short unix timestamp for date and time that shows month dd, yyyy 0:00 AM/PM<br>
 type: `String`<br>
 
 ```js
