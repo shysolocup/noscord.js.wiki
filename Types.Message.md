@@ -10,7 +10,7 @@ type: `AeplSubClass`<br>
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.id) id |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.content) content |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.replier) replier |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.edits) edits |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.to) to |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.url) url |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.author) author |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Types.Message.member) member |
