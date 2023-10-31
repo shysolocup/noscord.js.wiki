@@ -9,6 +9,6 @@ timestamp.short;
 
 <br>
 
-`<t:1543392060:f>` `November 28, 2018 9:01 AM	` 
+`<t:1543392060:f>` `November 28, 2018 9:01 AM` 
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Util.Timestamp) </h1>
