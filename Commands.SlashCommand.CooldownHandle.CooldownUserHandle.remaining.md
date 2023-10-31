@@ -1,10 +1,10 @@
-how long is left for the user's cooldown in milliseconds<br>
+how long is left for the user's cooldown in seconds<br>
 type: `Number`<br><br>
 
 ```js
-let handle = command.cooldown.get(user);
+let handle = command.cooldown.get(user); // 1m
 
-handle.remaining;
+handle.remaining; // 60
 ```
 
 ### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/CommandService/custard/CooldownUserHandle.js)
