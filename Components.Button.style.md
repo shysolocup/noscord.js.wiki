@@ -8,6 +8,8 @@ let button = new Button({
 
 ### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/ComponentService/components/Button.js)
 
+<br>
+
 | Type | Bit |
 | - | - |
 | Primary | 1 |
