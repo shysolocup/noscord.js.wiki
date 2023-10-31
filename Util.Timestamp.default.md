@@ -2,7 +2,7 @@ a default unix timestamp<br>
 type: `String`<br>
 
 ```js
-timestamp.embed;
+timestamp.default;
 ```
 
 ### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/UtilService/custard/Timestamp.js)
