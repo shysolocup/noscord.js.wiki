@@ -2,7 +2,7 @@
 ## [Home](https://github.com/paigeroid/noscord.js/wiki) | [Guides](https://github.com/paigeroid/noscord.js/wiki/Guides)
 | | |
 | - | - |
-| <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Client) Client </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Events) Events </b> |
+| <h3> [🛈](https://github.com/paigeroid/noscord.js/wiki/Client) Client </h3> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Events) Events </b> |
 | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Users) Users </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Messages) Messages </b> |
 | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Guilds) Guilds </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Channels) Channels </b> | 
 | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Permissions) Permissions </b> | <b> [🛈](https://github.com/paigeroid/noscord.js/wiki/Roles) Roles </b> |
