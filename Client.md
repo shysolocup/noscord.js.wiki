@@ -19,7 +19,7 @@ const client = new Client();
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.services) services | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.on()) on() | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.Row) Row | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client._staticEvents) _staticEvents |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.types) types | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.off()) off() | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.Blank) Blank | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client._customPerms) _customPerms |
 | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.spreads) spreads | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.onPress()) onPress()  | | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client._instances) _instances |
-| | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.onSubmit()) onSubmit() | | |
+| [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.stores) stores | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.onSubmit()) onSubmit() | | |
 | | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.onCommand()) onCommand() | | |
 | | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.command()) command() | | |
 | | [🛈](https://github.com/paigeroid/noscord.js/wiki/Client.spread()) spread() | | |
