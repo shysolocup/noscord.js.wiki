@@ -13,12 +13,12 @@ and stuff for you to use if you wish
 
 > dev versions with experimental features are here on github:
 > ```console
-> npm i paigeroid/noscord.js
+> npm i paishee/noscord.js
 > ```
 
 <br>
 
-### [Guides](https://github.com/paigeroid/noscord.js/wiki/Guides)
+### [Guides](https://github.com/paishee/noscord.js/wiki/Guides)
 
 <br>
 
