@@ -1,10 +1,9 @@
 <table>
 <tr><td>
 
-dynamically imports services<br>
+dynamically imports services with a custom syntax that<br>lets you mix and match types<br>
 
-> notes: 
-> - uses a custom syntax that lets you mix and match types
+> notes:
 > - automatically defines the services you import
 > <br>
 
