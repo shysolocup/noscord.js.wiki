@@ -11,7 +11,7 @@ removes a listener to a given event(s)<br>
 
 </td><td>
 
-- [src / Client / custard / on.js](https://github.com/paishee/noscord.js/blob/main/src/Client/custard/on.js)
+- [src / Client / custard / off.js](https://github.com/paishee/noscord.js/blob/main/src/Client/custard/off.js)
 
 </td></tr>
 
