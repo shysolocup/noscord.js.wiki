@@ -14,7 +14,7 @@ client.onSubmit(async (ctx) => {
     console.log("any selection has been submitted");
 });   
 
-client.onPress("my_selection", async (ctx) => {       
+client.onSubmit("my_selection", async (ctx) => {       
     console.log("my selection has been submitted");
 });   
 ```
