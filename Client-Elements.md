@@ -233,7 +233,7 @@
 </td><td>
 
 [comment]: <> (Method)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.onSlashCommand()) onSlashCommand()
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.onSlash()) onSlash()
 </td><td>
 
 [comment]: <> (Service)
@@ -257,7 +257,7 @@
 </td><td>
 
 [comment]: <> (Method)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.slashCommand()) slashCommand()
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.onPrefix()) onPrefix()
 </td><td>
 
 [comment]: <> (Service)
@@ -281,7 +281,7 @@
 </td><td>
 
 [comment]: <> (Method)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.prefixCommand()) prefixCommand()
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.slashCommand()) slashCommand()
 </td><td>
 
 [comment]: <> (Service)
@@ -305,7 +305,7 @@
 </td><td>
 
 [comment]: <> (Method)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.spread()) spread()
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.prefixCommand()) prefixCommand()
 </td><td>
 
 [comment]: <> (Service)
@@ -329,7 +329,7 @@
 </td><td>
 
 [comment]: <> (Method)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.setMax()) setMax()
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.spread()) spread()
 </td><td>
 
 [comment]: <> (Service)
@@ -353,7 +353,8 @@
 </td><td>
 
 [comment]: <> (Method)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.store()) store()
+
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.setMax()) setMax()
 </td><td>
 
 [comment]: <> (Service)
@@ -377,6 +378,7 @@
 </td><td>
 
 [comment]: <> (Method)
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.store()) store()
 </td><td>
 
 [comment]: <> (Service)
