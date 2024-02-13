@@ -102,7 +102,7 @@
 <tr><td>
 
 [comment]: <> (Property)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.types) types
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.services) services
 </td><td>
 
 [comment]: <> (Method)
@@ -128,7 +128,7 @@
 <tr><td>
 
 [comment]: <> (Property)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.services) services
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.spreads) spreads
 </td><td>
 
 [comment]: <> (Method)
@@ -154,7 +154,7 @@
 <tr><td>
 
 [comment]: <> (Property)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.spreads) spreads
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.slashCommands) slashCommands
 </td><td>
 
 [comment]: <> (Method)
@@ -180,7 +180,7 @@
 <tr><td>
 
 [comment]: <> (Property)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.stores) stores
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.prefixCommands) prefixCommands
 </td><td>
 
 [comment]: <> (Method)
@@ -205,7 +205,7 @@
 <tr><td>
 
 [comment]: <> (Property)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.slashCommands) slashCommands
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.types) types
 </td><td>
 
 [comment]: <> (Method)
@@ -229,7 +229,7 @@
 <tr><td>
 
 [comment]: <> (Property)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.prefixCommands) prefixCommands
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.users) users/members
 </td><td>
 
 [comment]: <> (Method)
@@ -253,6 +253,7 @@
 <tr><td>
 
 [comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.commands) commands/comm/com
 </td><td>
 
 [comment]: <> (Method)
@@ -276,6 +277,7 @@
 <tr><td>
 
 [comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.guilds) guilds
 </td><td>
 
 [comment]: <> (Method)
@@ -299,6 +301,7 @@
 <tr><td>
 
 [comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.roles) roles
 </td><td>
 
 [comment]: <> (Method)
@@ -322,6 +325,7 @@
 <tr><td>
 
 [comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.errors) errors/err
 </td><td>
 
 [comment]: <> (Method)
@@ -345,6 +349,7 @@
 <tr><td>
 
 [comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.channels) channels
 </td><td>
 
 [comment]: <> (Method)
@@ -367,6 +372,7 @@
 <tr><td>
 
 [comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.util) util/app
 </td><td>
 
 [comment]: <> (Method)
@@ -389,6 +395,7 @@
 <tr><td>
 
 [comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.attachments) attachments/att
 </td><td>
 
 [comment]: <> (Method)
@@ -411,6 +418,7 @@
 <tr><td>
 
 [comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.components) components/comp
 </td><td>
 
 [comment]: <> (Method)
@@ -433,6 +441,7 @@
 <tr><td>
 
 [comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.expressions) expressions/exp
 </td><td>
 
 [comment]: <> (Method)
@@ -440,6 +449,116 @@
 
 [comment]: <> (Service)
 [🛈](https://github.com/paishee/noscord.js/wiki/VoiceService) VoiceService
+</td><td>
+
+[comment]: <> (Class)
+</td><td>
+
+[comment]: <> (Internal)
+</td></tr>
+
+
+[comment]: <> ( 19th row )
+
+
+<tr><td>
+
+[comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.messages) messages/msg
+</td><td>
+
+[comment]: <> (Method)
+</td><td>
+
+[comment]: <> (Service)
+</td><td>
+
+[comment]: <> (Class)
+</td><td>
+
+[comment]: <> (Internal)
+</td></tr>
+
+
+[comment]: <> ( 20th row )
+
+
+<tr><td>
+
+[comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.permissions) permissions/perms
+</td><td>
+
+[comment]: <> (Method)
+</td><td>
+
+[comment]: <> (Service)
+</td><td>
+
+[comment]: <> (Class)
+</td><td>
+
+[comment]: <> (Internal)
+</td></tr>
+
+
+[comment]: <> ( 21st row )
+
+
+<tr><td>
+
+[comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.voice) voice
+</td><td>
+
+[comment]: <> (Method)
+</td><td>
+
+[comment]: <> (Service)
+</td><td>
+
+[comment]: <> (Class)
+</td><td>
+
+[comment]: <> (Internal)
+</td></tr>
+
+
+[comment]: <> ( 22nd row )
+
+
+<tr><td>
+
+[comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.logs) logs
+</td><td>
+
+[comment]: <> (Method)
+</td><td>
+
+[comment]: <> (Service)
+</td><td>
+
+[comment]: <> (Class)
+</td><td>
+
+[comment]: <> (Internal)
+</td></tr>
+
+
+[comment]: <> ( 23rd row )
+
+
+<tr><td>
+
+[comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.addons) addons
+</td><td>
+
+[comment]: <> (Method)
+</td><td>
+
+[comment]: <> (Service)
 </td><td>
 
 [comment]: <> (Class)
