@@ -1,4 +1,4 @@
-# [noscord.JS docs](https://youtu.be/dQw4w9WgXcQ)
+# [N⦿SCORD.JS docs](https://youtu.be/dQw4w9WgXcQ)
 ## [Home](https://github.com/paigeroid/noscord.js/wiki) | [Guides](https://github.com/paigeroid/noscord.js/wiki/Guides)
 | | |
 | - | - |
