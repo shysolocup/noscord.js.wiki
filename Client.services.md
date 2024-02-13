@@ -20,4 +20,4 @@ made up of initiated [AeplSubClass](https://github.com/paishee/aepl/wiki/SubClas
 
 </table>
 
-<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/Client) </h1>
+<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/Client-Elements) </h1>
