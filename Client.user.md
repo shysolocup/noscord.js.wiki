@@ -1,11 +1,33 @@
-(NOTE: only available after logging in)<br>
+<table>
+<tr><td>
 
-the client's user info<br>
-type: `ClientUser`<br><br>
-```js
-client.user
-```
+the client's user data stemming from [User](https://github.com/paishee/noscord.js/wiki/User)
+<br>
 
-### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Client/index.js)
+> notes: 
+> - the user can only be accessed<br> 
+> after running [Client.login()](https://github.com/paishee/noscord.js/wiki/Client.login())
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
+<br>
+
+</td><td> 
+
+[`User`](https://github.com/paishee/noscord.js/wiki/User)
+
+</td><td>
+
+[Client / index.js](https://github.com/paishee/noscord.js/blob/main/src/Client/index.js)
+
+</td></tr>
+
+</table><table>
+<tr><td>
+
+<a href="https://support.discord.com/"><img height=350 src="https://support.discord.com/hc/article_attachments/7933927399831" alt="https://support.discord.com/">
+
+[comment]: <> ( <a href="https://support.discord.com/hc/en-us/articles/4403147417623-Custom-Profiles"><img height=350 src="https://support.discord.com/hc/article_attachments/15527697917079" alt="https://support.discord.com/hc/en-us/articles/4403147417623-Custom-Profiles"> )
+
+</tr></td>
+</table>
+
+<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/Client) </h1>
