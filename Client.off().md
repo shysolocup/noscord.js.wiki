@@ -3,7 +3,23 @@
 
 removes a listener to a given event(s)<br>
 
-<br>
+<table>
+
+<tr><td> JS </td></tr>
+
+<tr><td>
+
+```js
+async function callback(ctx) {       
+    console.log(ctx);
+}
+
+client.on("send", callback); // adds the listener
+client.off("send", callback); // removes the listener
+```
+
+</td></tr>
+</table>
 
 </td><td> 
 
@@ -34,24 +50,6 @@ removes a listener to a given event(s)<br>
 
 </td>
 
-</table>
-
-<table>
-
-<tr><td> JS </td></tr>
-
-<tr><td>
-
-```js
-async function callback(ctx) {       
-    console.log(ctx);
-}
-
-client.on("send", callback); // adds the listener
-client.off("send", callback); // removes the listener
-```
-
-</td></tr>
 </table>
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client-Elements) </h1>
