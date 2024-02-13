@@ -30,4 +30,4 @@ the client's auth token from the [Discord Developer Portal](https://discord.com/
 </tr></td>
 </table>
 
-<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/Client) </h1>
+<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/Client-Elements) </h1>
