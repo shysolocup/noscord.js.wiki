@@ -353,6 +353,7 @@
 </td><td>
 
 [comment]: <> (Method)
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.store()) store()
 </td><td>
 
 [comment]: <> (Service)
