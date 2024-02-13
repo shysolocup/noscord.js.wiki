@@ -1,7 +1,7 @@
 <table>
 <tr><td>
 
-the primary Client class used in the API containing all of the services
+the primary Client class used in the API containing all of the doodads
 
 <table>
 
@@ -9,7 +9,7 @@ the primary Client class used in the API containing all of the services
 <tr><td>
 
 ```js
-const { Client } = require('noscord.js');      
+const { Client } = require('noscord.js');                
 
 const client = new Client();
 ```
