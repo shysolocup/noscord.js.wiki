@@ -405,9 +405,6 @@
 </td></tr>
 
 
-</table>
-
-
 [comment]: <> ( 17th row )
 
 
@@ -451,5 +448,8 @@
 [comment]: <> (Internal)
 </td></tr>
 
+
+
+</table>
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
