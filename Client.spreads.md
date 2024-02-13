@@ -20,4 +20,4 @@ runs spread functions created by [Client.spread()](https://github.com/paishee/no
 
 </table>
 
-<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/Client) </h1>
+<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/Client-Elements) </h1>
