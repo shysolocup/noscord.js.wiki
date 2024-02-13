@@ -23,8 +23,8 @@ const client = new Client();
 
 </td><td>
 
-[src / Client / index.js](https://github.com/paishee/noscord.js/blob/main/src/Client/index.js), <br>
-[src / Client](https://github.com/paishee/noscord.js/tree/main/src/Client)
+- [src / Client / index.js](https://github.com/paishee/noscord.js/blob/main/src/Client/index.js)
+- [src / Client](https://github.com/paishee/noscord.js/tree/main/src/Client)
 
 </td></tr>
 
