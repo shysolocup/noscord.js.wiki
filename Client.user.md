@@ -1,12 +1,11 @@
 <table>
 <tr><td>
 
-the client's user data stemming from [User](https://github.com/paishee/noscord.js/wiki/User)
+the client's user data stemming from the [User](https://github.com/paishee/noscord.js/wiki/User) typing
 <br>
 
 > notes: 
-> - the user can only be accessed<br> 
-> after running [Client.login()](https://github.com/paishee/noscord.js/wiki/Client.login())
+> - the user can only be accessed after running [Client.login()](https://github.com/paishee/noscord.js/wiki/Client.login())
 
 <br>
 
