@@ -1,7 +1,8 @@
 <table>
 <tr><td>
 
-the client's event store stemming from a [Soup](https://github.com/paishee/stews/wiki/Soup) object<br>
+the client's event store stemming from a [Soup](https://github.com/paishee/stews/wiki/Soup) object
+
 contains [Event](https://github.com/paishee/noscord.js) objects
 
 <br>
