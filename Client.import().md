@@ -45,7 +45,7 @@ dynamically imports services with a custom syntax that<br>lets you mix and match
 <tr><td>
 
 ```js
-client.import("users", "util", [ "guilds", "channels" ], { com: "commands" });       
+client.import("users", "util", [ "guilds", "channels" ], { com: "commands", exp: "expressions" });      
 ```
 
 </td></tr>
