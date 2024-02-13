@@ -204,7 +204,7 @@ const client = new Client();
 <tr><td>
 
 [comment]: <> (Property)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.spreads) spreads
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.stores) stores
 </td><td>
 
 [comment]: <> (Method)
@@ -225,7 +225,7 @@ const client = new Client();
 <tr><td>
 
 [comment]: <> (Property)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.stores) stores
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.slashCommands) slashCommands
 </td><td>
 
 [comment]: <> (Method)
@@ -245,7 +245,7 @@ const client = new Client();
 <tr><td>
 
 [comment]: <> (Property)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.slashCommands) slashCommands
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.prefixCommands) prefixCommands
 </td><td>
 
 [comment]: <> (Method)
@@ -265,7 +265,6 @@ const client = new Client();
 <tr><td>
 
 [comment]: <> (Property)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.prefixCommands) prefixCommands
 </td><td>
 
 [comment]: <> (Method)
