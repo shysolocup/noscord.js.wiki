@@ -1,11 +1,32 @@
-logs out then logs back in restarting the bot<br>
-type: `Function`<br>
-<br>
+<table>
+<tr><td>
+
+lets you conveniently log out then log back into the client<br>
+
+<table>
+<tr><td> JS </td></tr>
+
+<tr><td>
 
 ```js
-client.restart();
+client.restart();      
 ```
 
-### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Client/custard/restart.js)
+</td></tr>
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
+</table>
+
+</td><td> 
+
+`Function` `Sync`
+
+</td><td>
+
+- [src / Client / custard / restart.js](https://github.com/paishee/noscord.js/blob/main/src/Client/custard/restart.js)
+
+</td></tr>
+
+</table>
+
+
+<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client-Elements) </h1>
