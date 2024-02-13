@@ -12,8 +12,11 @@
 
 </tr><tr><td>
 
-the client's auth token from the [Discord Developer Portal](https://discord.com/developers/docs/game-sdk/applications)<br>
+the client's auth token from the [Discord Developer Portal](https://discord.com/developers/docs/game-sdk/applications)
+
 the token is a get value so it doesn't log in the console
+
+<br>
 
 </td><td> 
 
