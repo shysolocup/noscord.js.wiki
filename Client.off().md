@@ -43,7 +43,7 @@ removes a listener to a given event(s)<br>
 <tr><td>
 
 ```js
-function callback(ctx) {       
+async function callback(ctx) {       
     console.log(ctx);
 }
 
