@@ -1,20 +1,57 @@
-removes event listeners<br>
-type: `Function`<br><br>
-arguments: 
-- event/events `String/Array`
-- action `Function`
-<br><br>
+<table>
+<tr><td>
+
+removes a listener to a given event(s)<br>
+
+<br>
+
+</td><td> 
+
+`Function` `Sync`
+
+</td><td>
+
+- [src / Client / custard / on.js](https://github.com/paishee/noscord.js/blob/main/src/Client/custard/on.js)
+
+</td></tr>
+
+</table>
+
+<table>
+<tr>
+
+<td>
+
+#### Arguments:
+> - *event(s)* `String` or `Array`<br>
+> all of the events you want to remove a listener from<br>
+>
+> - *callback* `Function`<br>
+> callback for the listener
+> <br>
+
+<br>
+
+</td>
+
+</table>
+
+<table>
+
+<tr><td> JS </td></tr>
+
+<tr><td>
 
 ```js
-client.off("ready", a);
+function callback(ctx) {       
+    console.log(ctx);
+}
 
-
-client.off("send", b);
-
-
-client.off(["delete", "edit"], c);
+client.on("send", callback); // adds the listener
+client.off("send", callback); // removes the listener
 ```
 
-### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Client/custard/off.js)
+</td></tr>
+</table>
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
+<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client-Elements) </h1>
