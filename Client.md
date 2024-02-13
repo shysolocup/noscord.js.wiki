@@ -1,7 +1,7 @@
 <table>
 <tr><td>
 
-the primary Client class used in the API
+the primary Client class used in the API containing all of the services
 
 <table>
 
