@@ -40,7 +40,7 @@ client.onPress("my_button", async (ctx) => {
 <td>
 
 #### Arguments:
-> - *id* `String`<br>
+> - *?id* `String`<br>
 > specific button id to listen for<br>
 >
 > - *callback* `Function`<br>
