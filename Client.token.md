@@ -1,12 +1,40 @@
-(NOTE: only available after logging in)<br>
+<table>
 
-the token for the bot<br>
-type: `String`<br><br>
-```js
-client.token
-```
+<tr>
+<th>
 
-### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Client/index.js)
+## Info:
+
+</th>
+
+<th> Type </th>
+<th> Source </th>
+
+</tr><tr><td>
+
+the client's auth token from the [Discord Developer Portal](https://discord.com/developers/docs/game-sdk/applications)<br>
+the token is a get value so it doesn't log in the console
+
+</td><td> 
+
+`String`
+
+</td><td>
+
+[Client / index.js](https://github.com/paishee/noscord.js/blob/main/src/Client/index.js)
+
+</td></tr>
+
+</table><table>
+<tr><td>
+
+<a href="https://discordjs.guide/preparations/setting-up-a-bot-application.html#creating-your-bot"><img height=225 src="https://discordjs.guide/assets/create-app.ed82aede.png" alt="https://discordjs.guide/preparations/setting-up-a-bot-application.html#creating-your-bot">
 
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
+<a href="https://discordjs.guide/preparations/setting-up-a-bot-application.html#creating-your-bot"><img height=200 src="https://discordjs.guide/assets/created-bot.de724f7c.png" alt="https://discordjs.guide/preparations/setting-up-a-bot-application.html#creating-your-bot">
+
+
+</tr></td>
+</table>
+
+<br> <h1> [🢀 Back](https://github.com/paishee/pice/wiki/Pice) </h1>
