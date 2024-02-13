@@ -25,7 +25,7 @@ client.import("guilds");
 </td><td>
 
 - [src / Client / index.js](https://github.com/paishee/noscord.js/blob/main/src/Client/index.js)
-- [src / Services / CommandService](https://github.com/paishee/noscord.js/tree/main/src/Services/GuildService)
+- [src / Services / GuildService](https://github.com/paishee/noscord.js/tree/main/src/Services/GuildService)
 
 </td></tr>
 
