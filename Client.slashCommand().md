@@ -2,7 +2,6 @@
 <tr><td>
 
 creates a new slash command<br>
-
 <br>
 
 </td><td> 
