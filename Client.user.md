@@ -14,7 +14,8 @@ the client's user data stemming from the [User](https://github.com/paishee/nosco
 
 </td><td>
 
-[Client / index.js](https://github.com/paishee/noscord.js/blob/main/src/Client/index.js)
+- [src / Client / index.js](https://github.com/paishee/noscord.js/blob/main/src/Client/index.js)
+- [src / Services / TypeService / types / User](https://github.com/paishee/noscord.js/tree/main/src/Services/TypeService/types/User)
 
 </td></tr>
 
