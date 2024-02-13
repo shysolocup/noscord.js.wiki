@@ -37,4 +37,4 @@ the token is a get value so it doesn't log in the console
 </tr></td>
 </table>
 
-<br> <h1> [🢀 Back](https://github.com/paishee/pice/wiki/Pice) </h1>
+<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/Client) </h1>
