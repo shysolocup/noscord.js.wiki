@@ -1,4 +1,16 @@
-<table><tr><td>
+<table>
+
+<tr>
+<th>
+
+## Info:
+
+</th>
+
+<th> Type </th>
+<th> Source </th>
+
+</tr><tr><td>
 
 the client's auth token from the [Discord Developer Portal](https://discord.com/developers/docs/game-sdk/applications)
 
