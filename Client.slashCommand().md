@@ -3,20 +3,7 @@
 
 creates a new slash command<br>
 
-<table>
-
-<tr><td> JS </td></tr>
-
-<tr><td>
-
-```js
-client.slashCommand("example", "example command", async (ctx) => {      
-    console.log(ctx);
-});
-```
-
-</td></tr>
-</table>
+<br>
 
 </td><td> 
 
@@ -64,6 +51,21 @@ client.slashCommand("example", "example command", async (ctx) => {
 
 </td>
 
+</table>
+
+<table>
+
+<tr><td> JS </td></tr>
+
+<tr><td>
+
+```js
+client.slashCommand("example", "example command", async (ctx) => {      
+    console.log(ctx);
+});
+```
+
+</td></tr>
 </table>
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client-Elements) </h1>
