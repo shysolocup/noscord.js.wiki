@@ -568,6 +568,28 @@
 </td></tr>
 
 
+[comment]: <> ( 24th row )
+
+
+<tr><td>
+
+[comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.storage) storage/stores
+</td><td>
+
+[comment]: <> (Method)
+</td><td>
+
+[comment]: <> (Service)
+</td><td>
+
+[comment]: <> (Class)
+</td><td>
+
+[comment]: <> (Internal)
+</td></tr>
+
+
 
 </table>
 
