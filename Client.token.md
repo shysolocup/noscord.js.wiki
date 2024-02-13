@@ -14,7 +14,7 @@ the client's auth token from the [Discord Developer Portal](https://discord.com/
 
 </td><td>
 
-[Client / index.js](https://github.com/paishee/noscord.js/blob/main/src/Client/index.js)
+- [src / Client / index.js](https://github.com/paishee/noscord.js/blob/main/src/Client/index.js)
 
 </td></tr>
 
