@@ -45,6 +45,12 @@ const client = new Client();
 
 <br>
 
+</td><td>
+
+## [Client Elements](https://github.com/paishee/noscord.js/wiki/Client-Elements)
+
+</td>
+
 </table>
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki) </h1>
