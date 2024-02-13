@@ -23,7 +23,7 @@ the client's user data stemming from [User](https://github.com/paishee/noscord.j
 </table><table>
 <tr><td>
 
-<a href="https://support.discord.com/"><img height=350 src="https://support.discord.com/hc/article_attachments/7933927399831" alt="https://support.discord.com/">
+<a href="https://support.discord.com/"><img height=475 src="https://support.discord.com/hc/article_attachments/7933927399831" alt="https://support.discord.com/">
 
 [comment]: <> ( <a href="https://support.discord.com/hc/en-us/articles/4403147417623-Custom-Profiles"><img height=350 src="https://support.discord.com/hc/article_attachments/15527697917079" alt="https://support.discord.com/hc/en-us/articles/4403147417623-Custom-Profiles"> )
 
