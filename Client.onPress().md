@@ -10,8 +10,12 @@ adds a new listener to button press events<br>
 <tr><td>
 
 ```js
+client.onPress(async (ctx) => {       
+    console.log("any button has been pressed");
+});   
+
 client.onPress("my_button", async (ctx) => {       
-    console.log(ctx);
+    console.log("my button has been pressed");
 });   
 ```
 
