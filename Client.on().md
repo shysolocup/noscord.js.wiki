@@ -10,7 +10,7 @@ adds a new listener to a given event(s)<br>
 <tr><td>
 
 ```js
-client.on("send", (ctx) => {       
+client.on("send", async (ctx) => {       
     console.log(ctx);
 });   
 ```
