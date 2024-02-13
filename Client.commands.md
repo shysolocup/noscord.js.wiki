@@ -1,9 +1,34 @@
-the client's command storage<br>
-type: `Soup`<br><br>
+<table>
+<tr><td>
+
+the client's command parts accessed through the [CommandService](https://github.com/paishee/noscord.js/wiki/CommandService) 
+
+alternatively you could use [Client.import()](https://github.com/paishee/noscord.js/wiki/Client.import()) like this:
+<table>
+
+<tr><td> JS </td></tr>
+<tr><td>
+
 ```js
-client.commands
+client.import("commands");            
 ```
 
-### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Client/index.js)
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
+</tr></td>
+</table>
+<br>
+
+</td><td> 
+
+[`CommandServiceInstance`](https://github.com/paishee/noscord.js/wiki/CommandService)
+
+</td><td>
+
+- [src / Client / index.js](https://github.com/paishee/noscord.js/blob/main/src/Client/index.js)
+- [src / Services / CommandService](https://github.com/paishee/noscord.js/tree/main/src/Services/CommandService)
+
+</td></tr>
+
+</table>
+
+<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/Client-Elements) </h1>
