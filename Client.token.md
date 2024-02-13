@@ -6,8 +6,7 @@ the client's auth token from the [Discord Developer Portal](https://discord.com/
 > notes: 
 > - the token is a get value for security so it doesn't log in the console
 > - the token can only be accessed after running [client.login()](https://github.com/paishee/noscord.js/wiki/Client.login())
-
-<br>
+> <br>
 
 </td><td> 
 
