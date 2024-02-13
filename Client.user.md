@@ -29,4 +29,4 @@ the client's user data stemming from the [User](https://github.com/paishee/nosco
 </tr></td>
 </table>
 
-<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/Client) </h1>
+<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/Client-Elements) </h1>
