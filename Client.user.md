@@ -6,8 +6,7 @@ the client's user data stemming from the [User](https://github.com/paishee/nosco
 
 > notes: 
 > - the user can only be accessed after running [Client.login()](https://github.com/paishee/noscord.js/wiki/Client.login())
-
-<br>
+> <br>
 
 </td><td> 
 
