@@ -3,7 +3,7 @@
 
 the client's typings accessed through the [TypeService](https://github.com/paishee/noscord.js/wiki/TypeService) 
 
-alternatively you could use import like this:
+alternatively you could use [Client.import()](https://github.com/paishee/noscord.js/wiki/Client.import()) like this:
 <table>
 
 <tr><td> JS </td></tr>
