@@ -256,29 +256,6 @@
 </td><td>
 
 [comment]: <> (Method)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.onPrefixCommand()) onPrefixCommand()
-</td><td>
-
-[comment]: <> (Service)
-[🛈](https://github.com/paishee/noscord.js/wiki/GuildService) GuildService
-</td><td>
-
-[comment]: <> (Class)
-</td><td>
-
-[comment]: <> (Internal)
-</td></tr>
-
-
-[comment]: <> ( 11th row )
-
-
-<tr><td>
-
-[comment]: <> (Property)
-</td><td>
-
-[comment]: <> (Method)
 [🛈](https://github.com/paishee/noscord.js/wiki/Client.slashCommand()) slashCommand()
 </td><td>
 
@@ -293,7 +270,7 @@
 </td></tr>
 
 
-[comment]: <> ( 12th row )
+[comment]: <> ( 11th row )
 
 
 <tr><td>
@@ -316,7 +293,7 @@
 </td></tr>
 
 
-[comment]: <> ( 13th row )
+[comment]: <> ( 12th row )
 
 
 <tr><td>
@@ -339,7 +316,7 @@
 </td></tr>
 
 
-[comment]: <> ( 14th row )
+[comment]: <> ( 13th row )
 
 
 <tr><td>
@@ -362,7 +339,7 @@
 </td></tr>
 
 
-[comment]: <> ( 15th row )
+[comment]: <> ( 14th row )
 
 
 <tr><td>
@@ -384,7 +361,7 @@
 </td></tr>
 
 
-[comment]: <> ( 16th row )
+[comment]: <> ( 15th row )
 
 
 <tr><td>
@@ -406,7 +383,7 @@
 </td></tr>
 
 
-[comment]: <> ( 17th row )
+[comment]: <> ( 16th row )
 
 
 <tr><td>
@@ -431,7 +408,7 @@
 </table>
 
 
-[comment]: <> ( 18th row )
+[comment]: <> ( 17th row )
 
 
 <tr><td>
@@ -453,7 +430,7 @@
 </td></tr>
 
 
-[comment]: <> ( 19th row )
+[comment]: <> ( 18th row )
 
 
 <tr><td>
