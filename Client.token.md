@@ -31,10 +31,10 @@ the token is a get value so it doesn't log in the console
 </table><table>
 <tr><td>
 
-<a href="https://discordjs.guide/preparations/setting-up-a-bot-application.html#creating-your-bot"><img height=225 src="https://discordjs.guide/assets/create-app.ed82aede.png" alt="https://discordjs.guide/preparations/setting-up-a-bot-application.html#creating-your-bot">
+<a href="https://discordjs.guide/preparations/setting-up-a-bot-application.html#creating-your-bot"><img height=250 src="https://discordjs.guide/assets/create-app.ed82aede.png" alt="https://discordjs.guide/preparations/setting-up-a-bot-application.html#creating-your-bot">
 
 
-<a href="https://discordjs.guide/preparations/setting-up-a-bot-application.html#creating-your-bot"><img height=200 src="https://discordjs.guide/assets/created-bot.de724f7c.png" alt="https://discordjs.guide/preparations/setting-up-a-bot-application.html#creating-your-bot">
+<a href="https://discordjs.guide/preparations/setting-up-a-bot-application.html#creating-your-bot"><img height=215 src="https://discordjs.guide/assets/created-bot.de724f7c.png" alt="https://discordjs.guide/preparations/setting-up-a-bot-application.html#creating-your-bot">
 
 
 </tr></td>
