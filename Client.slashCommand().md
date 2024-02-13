@@ -1,7 +1,9 @@
 <table>
 <tr><td>
 
-creates a new slash command<br>
+creates a new global [Slash Command](https://github.com/paishee/noscord.js/SlashCommand)<br>
+
+works the same as [Commands.createSlash()](https://github.com/paishee/noscord.js/wiki/Commands.createSlash())
 
 </td><td> 
 
@@ -10,6 +12,9 @@ creates a new slash command<br>
 </td><td>
 
 - [src / Client / custard / slashCommand.js](https://github.com/paishee/noscord.js/blob/main/src/Client/custard/slashCommand.js)
+- [src / Services / CommandService / custard/ createSlash.js](https://github.com/paishee/noscord.js/blob/main/src/Services/CommandService/custard/createSlash.js)
+- [src / Services / CommandService / custard/ SlashCommand.js](https://github.com/paishee/noscord.js/blob/main/src/Services/CommandService/custard/SlashCommand.js)
+
 
 </td></tr>
 
