@@ -19,8 +19,6 @@ const client = new Client();
 
 </td><td> 
 
-`Client`
-
 `AeplClass`
 
 </td><td>
