@@ -41,7 +41,7 @@ client.on("send", (ctx) => {
 
 #### Arguments:
 > - *?guild* [`Guild`](https://github.com/paishee/noscord.js/wiki/Guild)<br>
-> guild to get the channels from<br>
+> guild to get the text channels from<br>
 > <br>
 
 <br>
