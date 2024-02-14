@@ -4,6 +4,8 @@
 class for blank events
 
 events are stored in [Client.events](https://github.com/paishee/noscord.js/wiki/Client.events)
+
+<br>
 </td><td> 
 
 `AeplSubClass`
