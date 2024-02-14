@@ -31,23 +31,26 @@ handles Discord.JS-tied events and acts as a middle-man between Discord.JS, the 
 client._handler.init(
 
     
-    name = ["messageCreate", "send"],  // names of the event
+    name = ["messageReply", "reply"],  // names of the event
 
     
-    func = async function (ctx) { // formatting for types and stuff
+    func = async function (...args) { // formatting for types and stuff
         let types = this.types;
         let msg = new types.Message;
         
-        await msg.apply(ctx);
+        await msg.apply(...args);
     
-        return [msg];
+        return [msg, msg.replier];
     }, 
 
     
-    glue = "messageCreate" // what discord.js event it's tied to
+    glue = "messageCreate", // what discord.js event it's tied to
 
     
-);
+    term = function(ctx) { // specific action that triggers the event
+        return !!ctx.reference;
+    }
+)}
 ```
 
 </td></tr>
