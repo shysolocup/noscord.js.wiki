@@ -5,12 +5,6 @@
 [comment]: <> (hub buttons)
 <table>
 
-<td>
-
-### Services
-
-</td>
-
 <tr><td>
 
 [comment]: <> (client)
