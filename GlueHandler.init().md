@@ -1,7 +1,7 @@
 <table>
 <tr><td>
 
-creates a new glued event<br>
+creates a new glued event with the given info<br>
 
 > notes:
 > - optional *term* argument lets you filter the event for certain flags
