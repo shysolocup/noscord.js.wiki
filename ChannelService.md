@@ -42,4 +42,4 @@ client.on("ready", async () => {
 </td></tr>
 </table>
 
-<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/Client) </h1>
+<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/ChannelService) </h1>
