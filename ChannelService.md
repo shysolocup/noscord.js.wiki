@@ -35,6 +35,10 @@ client.on("ready", async () => {
 });
 ```
 
+</td><td>
+
+# [[ + ]](https://github.com/paishee/noscord.js/wiki/ChannelService-Elements)
+
 </td></tr>
 </table>
 
