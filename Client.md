@@ -39,8 +39,8 @@ const client = new Client();
 > - *?settings* `Object`<br>
 > object with different settings for the client<br>
 > possible settings:
->> - *?intents* `Array` or `Number`: gateway intents for the client
->> - *?prefix* `String`: prefix for commands
+>> - *intents* `Array` or `Number`: gateway intents for the client
+>> - *prefix* `String`: prefix for commands
 > <br>
 
 <br>
