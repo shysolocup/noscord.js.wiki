@@ -107,4 +107,4 @@ attachments.create(imgUrl, { name: "logo", width: 50, height: 50 });
 
 </table>
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
+<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/Client) </h1>
