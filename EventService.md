@@ -65,7 +65,7 @@ event.fire(1, 2);
 <tr><td>
 
 [comment]: <> (Property)
-[🛈](https://github.com/paishee/noscord.js/wiki/EventService.list) list
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.events) list
 </td><td>
 
 [comment]: <> (Method)
