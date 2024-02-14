@@ -3,7 +3,7 @@
 
 service class for channel related methods
 
-if you're looking for specific channel types look to the [Channel Types Guide](https://github.com/paishee/wiki/Channel-Types-Guide)
+if you're looking for specific channel types look to the [Channel Types Guide](https://github.com/paishee/wiki/noscord.js/Channel-Types-Guide)
 </td><td> 
 
 `AeplSubClass`
