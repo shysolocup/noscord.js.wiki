@@ -14,7 +14,7 @@ returns a [ChannelGroup](https://github.com/paishee/noscord.js/wiki/ChannelGroup
 ```js
 client.import("channels");
 
-client.on("send", (ctx) => {
+client.on("send", async (ctx) => {
     let stuff = await channels.categories(ctx.guild);
 });
 ```
