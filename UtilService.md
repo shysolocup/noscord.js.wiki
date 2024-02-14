@@ -49,7 +49,9 @@ client.on("ready", async () =>
 });
 ```
 
-</td><td>
+</td></tr>
+
+</table>
 
 
 <table>
