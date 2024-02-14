@@ -5,7 +5,7 @@ service class for handling, creating, and storing event-related stuff
 
 > notes:
 > - events are stored in [Client.events](https://github.com/paishee/noscord.js/wiki/Client.events)<br>
-> - glue handling is a big rabbit hole I don't suggest going through it unless you really want to learn how it works internally
+> - [glue handling](https://github.com/paishee/noscord.js/wiki/GlueHandler) is a big rabbit hole I don't suggest going through it unless you really want to learn how it works internally
 
 </td><td> 
 
