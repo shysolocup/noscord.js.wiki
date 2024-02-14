@@ -14,6 +14,7 @@ contains [Event](https://github.com/paishee/noscord.js) objects
 </td><td>
 
 - [src / Client / index.js](https://github.com/paishee/noscord.js/blob/main/src/Client/index.js)
+- [src / Services / EventService / index.js](https://github.com/paishee/noscord.js/blob/main/src/Services/EventService/index.js)
 - [src / Services / EventService / Event.js](https://github.com/paishee/noscord.js/blob/main/src/Services/EventService/Event.js)
 - [src / Services / EventService / glue / events](https://github.com/paishee/noscord.js/tree/main/src/Services/EventService/glue/events)
 
