@@ -14,7 +14,7 @@ returns a Number
 ```js
 client.import("channels");
 
-client.on("send", (ctx) => {
+client.on("send", async (ctx) => {
     let stuff = await channels.count(ctx.guild);
 });
 ```
