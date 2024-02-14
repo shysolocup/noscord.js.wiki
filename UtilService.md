@@ -58,6 +58,8 @@ client.on("ready", async () =>
 [comment]: <> ( top row )
 
 <tr><th>
+<h3>  Properties  </h3>
+</th><th>
 <h3>  Methods  </h3>
 </th><th>
 <h3>  Classes  </h3>
@@ -70,12 +72,16 @@ client.on("ready", async () =>
 
 <tr><td>
 
+[comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/UtilService.colors) colors
+</td><td>
+
 [comment]: <> (Method)
-[🛈](https://github.com/paishee/noscord.js/wiki/AddonService.create()) create()
+[🛈](https://github.com/paishee/noscord.js/wiki/UtilService.parse()) parse()
 </td><td>
 
 [comment]: <> (Class)
-[🛈](https://github.com/paishee/noscord.js/wiki/Addon) Addon
+[🛈](https://github.com/paishee/noscord.js/wiki/Timestamp) Timestamp
 </td></tr>
 
 
@@ -83,17 +89,6 @@ client.on("ready", async () =>
 </table>
 
 <br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/Client) </h1>
-
-section for general utilities like random stuff, code generation, timestamps, colors<br>
-type: `AeplSubClass`<br>
-
-```js
-client.import("util");
-```
-
-### [source](https://github.com/paigeroid/noscord.js/tree/main/src/Services/UtilService)
-
-<br>
 
 | <h3>Properties</h3> | <h3>Methods</h3> | <h3>Classes</h3> |
 | - | - | - |
