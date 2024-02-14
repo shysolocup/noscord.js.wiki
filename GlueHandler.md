@@ -1,16 +1,106 @@
-handles Discord.JS-tied events and acts as a middle-man between discord.js, the client, and the user<br>
-type: `AeplSubClass`<br>
+<table>
+<tr><td>
 
-### [source](https://github.com/paigeroid/noscord.js/tree/main/src/Services/EventService/glue)
+handles Discord.JS-tied events and acts as a middle-man between Discord.JS, the client, and the developer
 
-<br>
-
-| <h3>Properties</h3> | <h3>Methods</h3>
-| - | - |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.GlueHandler.client) client | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.GlueHandler.init()) init() |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.GlueHandler.types) types |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.GlueHandler._base) _base |
+> notes:
+> - there should be a default glue handler in the client named [Client._handler](https://github.com/paishee/noscord.js/wiki/Client._handler)
+> - glue events are stored in [ src / Services / EventService / glue / events](https://github.com/paishee/noscord.js/tree/main/src/Services/EventService/glue/events)
 
 <br>
+</td><td> 
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Events) </h1>
+`AeplSubClass`
+
+</td><td>
+
+- [src / Services / EventService / glue / index.js](https://github.com/paishee/noscord.js/blob/main/src/Services/EventService/glue/index.js)
+- [src / Services / EventService / glue / events](https://github.com/paishee/noscord.js/tree/main/src/Services/EventService/glue/events)
+- [src / Client / index.js](https://github.com/paishee/noscord.js/tree/main/src/Client/index.js)
+
+</td></tr>
+
+</table>
+
+<table>
+
+<tr><td> JS </td></tr>
+<tr><td>
+
+```js
+// src / Services / EventService / glue / events / messageCreate.js
+module.exports = (handler) => { handler.init(
+
+    
+    name = ["messageCreate", "send"],  // names of the event
+
+    
+    func = async function (ctx) { // formatting for types and stuff
+        let types = this.types;
+        let msg = new types.Message;
+        
+        await msg.apply(ctx);
+    
+        return [msg];
+    }, 
+
+    
+    glue = "messageCreate" // what discord.js event it's tied to
+
+    
+)}
+```
+
+</td></tr>
+</table>
+
+<table>
+
+[comment]: <> ( top row )
+
+<tr><th>
+<h3>  Properties  </h3>
+</th><th>
+<h3>  Methods  </h3>
+</th></tr>
+
+
+
+[comment]: <> ( 1st row )
+
+
+<tr><td>
+
+[comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/GlueHandler.client) client
+</td><td>
+
+[comment]: <> (Method)
+[🛈](https://github.com/paishee/noscord.js/wiki/GlueHandler.init()) init()
+</td></tr>
+
+
+[comment]: <> ( 2nd row )
+
+
+<tr><td>
+
+[comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/GlueHandler.types) types
+</td></tr>
+
+
+[comment]: <> ( 3rd row )
+
+
+<tr><td>
+
+[comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/GlueHandler._base) _base
+</td></tr>
+
+
+
+</table>
+
+<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/EventService) </h1>
