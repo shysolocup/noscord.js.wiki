@@ -50,7 +50,7 @@ client._handler.init(
     term = function(ctx) { // specific action that triggers the event
         return !!ctx.reference;
     }
-)}
+);
 ```
 
 </td></tr>
