@@ -1,22 +1,97 @@
-handles and stores event-related stuff<br>
-type: `AeplSubClass`<br>
+<table>
+<tr><td>
+
+service class for handling, creating, and storing event-related stuff
+
+events are stored in [Client.events](https://github.com/paishee/noscord.js/wiki/Client.events)
+
+</td><td> 
+
+`AeplSubClass`
+
+</td><td>
+
+- [src / Services / EventService](https://github.com/paishee/noscord.js/tree/main/src/Services/EventService)
+- [src / Client / index.js](https://github.com/paishee/noscord.js/blob/main/src/Client/index.js)
+
+</td></tr>
+
+</table>
+
+<table>
+
+<tr><td> JS </td></tr>
+<tr><td>
 
 ```js
+const { Client } = require('noscord.js');                
+const client = new Client();
+
 client.import("events");
 
-let event = new events.Event();
-client.events.push("name", event);
+let event = new events.Event;
+client.events.push("example", event);
+
+client.on("example", (a, b) => {
+    console.log(a, b); // 1 2
+});
+
+event.fire(1, 2);
 ```
 
-### [source](https://github.com/paigeroid/noscord.js/tree/main/src/Services/EventService)
+</td></tr>
+</table>
 
-<br>
 
-| <h3>Properties</h3> | <h3>Methods</h3> | <h3>Classes</h3> |
-| - | - | - |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.list) list | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.create()) create() | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.Event) Event |
-| | | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.GlueHandler) GlueHandler |
+<table>
 
-<br>
+[comment]: <> ( top row )
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki) </h1>
+<tr><th>
+<h3>  Properties  </h3>
+</th><th>
+<h3>  Methods  </h3>
+</th><th>
+<h3>  Classes  </h3>
+</th></tr>
+
+
+
+[comment]: <> ( 1st row )
+
+
+<tr><td>
+
+[comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/EventService.list) list
+</td><td>
+
+[comment]: <> (Method)
+[🛈](https://github.com/paishee/noscord.js/wiki/EventService.create()) create()
+</td><td>
+
+[comment]: <> (Class)
+[🛈](https://github.com/paishee/noscord.js/wiki/Event) Event
+</td></tr>
+
+
+[comment]: <> ( 2nd row )
+
+
+<tr><td>
+
+[comment]: <> (Property)
+</td><td>
+
+[comment]: <> (Method)
+</td><td>
+
+[comment]: <> (Class)
+[🛈](https://github.com/paishee/noscord.js/wiki/GlueHandler) GlueHandler
+</td></tr>
+
+
+
+</table>
+
+<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/Client) </h1>
