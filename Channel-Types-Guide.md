@@ -149,3 +149,6 @@
 > > <br>
 > <br>
 </td></tr></table>
+
+
+<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Guides) </h1>
