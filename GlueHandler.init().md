@@ -32,11 +32,11 @@ creates a new glued event<br>
 > - *name(s)* `String` or `Array`<br>
 > name(s) of the new event<br>
 >
-> - *callback* `Function`<br>
+> - *func* `Function`<br>
 > callback for altering the output of the Discord.JS event<br>
 > must return an Array
 >
-> - *DjsEvent* `String`<br>
+> - *glue* `String`<br>
 > Discord.JS event to glue to
 >
 > - *?term* `Function`<br>
