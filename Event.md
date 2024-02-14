@@ -29,10 +29,10 @@ const client = new Client();
 client.import("events");
 
 let event = new events.Event();
-client.events.push("name", event);
+client.events.push("example", event);
 
 
-client.on("name", (a, b) => {
+client.on("example", (a, b) => {
     console.log(a, b); // 1 2
 });
 
@@ -64,7 +64,7 @@ event.fire(1, 2);
 [🛈](https://github.com/paishee/noscord.js/wiki/Event.listeners) listeners
 </td><td>
 
-[comment]: <> (Class)
+[comment]: <> (Method)
 [🛈](https://github.com/paishee/noscord.js/wiki/Event.listen()) listen()
 </td></tr>
 
@@ -77,7 +77,7 @@ event.fire(1, 2);
 [comment]: <> (Property)
 </td><td>
 
-[comment]: <> (Class)
+[comment]: <> (Method)
 [🛈](https://github.com/paishee/noscord.js/wiki/Event.fire()) fire()
 </td></tr>
 
