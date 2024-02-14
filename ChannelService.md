@@ -1,9 +1,9 @@
 <table>
 <tr><td>
 
-service class for fetching and altering channels
+service class for channel related methods
 
-if you're looking for specific channel types 
+if you're looking for specific channel types look to the [Channel Types Guide](https://github.com/paishee/wiki/Channel-Types-Guide)
 </td><td> 
 
 `AeplSubClass`
@@ -28,11 +28,13 @@ if you're looking for specific channel types
 const { Client } = require('noscord.js');                
 const client = new Client();
 
-client.import("attachments");
+client.import("channels");
 
-let imgUrl = "https://raw.githubusercontent.com/paishee/noscord.js/main/assets/mini%20noscord.js.png";
+client.on("ready", async () => {
+    let channel = await channels.get("put your id here");
 
-attachments.create(imgUrl, { name: "logo", width: 50, height: 50 });
+    channel.send("example");
+});
 ```
 
 </td></tr>
