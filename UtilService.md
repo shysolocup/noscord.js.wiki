@@ -49,8 +49,7 @@ client.on("ready", async () =>
 });
 ```
 
-</td></tr>
-</table>
+</td><td>
 
 
 <table>
@@ -85,18 +84,76 @@ client.on("ready", async () =>
 </td></tr>
 
 
+[comment]: <> ( 2nd row )
+
+
+<tr><td>
+
+[comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/UtilService.random) random
+</td><td>
+
+[comment]: <> (Method)
+[🛈](https://github.com/paishee/noscord.js/wiki/UtilService.parseMs()) parseMs()
+</td><td>
+
+[comment]: <> (Class)
+[🛈](https://github.com/paishee/noscord.js/wiki/Numer) Numer
+</td></tr>
+
+
+[comment]: <> ( 3rd row )
+
+
+<tr><td>
+
+[comment]: <> (Property)
+</td><td>
+
+[comment]: <> (Method)
+[🛈](https://github.com/paishee/noscord.js/wiki/UtilService.sleep()) sleep()
+</td><td>
+
+[comment]: <> (Class)
+[🛈](https://github.com/paishee/noscord.js/wiki/Pad) Pad
+</td></tr>
+
+
+[comment]: <> ( 4th row )
+
+
+<tr><td>
+
+[comment]: <> (Property)
+</td><td>
+
+[comment]: <> (Method)
+[🛈](https://github.com/paishee/noscord.js/wiki/UtilService.numer()) numer()
+</td><td>
+
+[comment]: <> (Class)
+</td></tr>
+
+
+[comment]: <> ( 5th row )
+
+
+<tr><td>
+
+[comment]: <> (Property)
+</td><td>
+
+[comment]: <> (Method)
+[🛈](https://github.com/paishee/noscord.js/wiki/UtilService.pad()) pad()
+</td><td>
+
+[comment]: <> (Class)
+</td></tr>
 
 </table>
 
+
+</td></tr>
+</table>
+
 <br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/Client) </h1>
-
-| <h3>Properties</h3> | <h3>Methods</h3> | <h3>Classes</h3> |
-| - | - | - |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Util.colors) colors | [🛈](https://github.com/paigeroid/noscord.js/wiki/Util.parse()) parse() | [🛈](https://github.com/paigeroid/noscord.js/wiki/Util.Timestamp) Timestamp |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Util.random) random | [🛈](https://github.com/paigeroid/noscord.js/wiki/Util.parseMs()) parseMs() | [🛈](https://github.com/paigeroid/noscord.js/wiki/Util.Numer) Numer |
-| | [🛈](https://github.com/paigeroid/noscord.js/wiki/Util.sleep()) sleep() | [🛈](https://github.com/paigeroid/noscord.js/wiki/Util.Pad) Pad |
-| | [🛈](https://github.com/paigeroid/noscord.js/wiki/Util.numer()) numer() | |
-| | [🛈](https://github.com/paigeroid/noscord.js/wiki/Util.pad()) pad() | |
-| | [🛈](https://github.com/paigeroid/noscord.js/wiki/Util.snowflake()) snowflake() | |
-
-<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki) </h1>
