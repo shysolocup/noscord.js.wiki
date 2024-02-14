@@ -1,36 +1,9 @@
 <table>
 <tr><td>
 
-service class for creating addons
+service class for creating addon service classes
 
-<table>
-
-<tr><td> JS </td></tr>
-<tr><td>
-
-```js
-const { Client } = require('noscord.js');                
-const client = new Client();
-
-client.import("addons");
-
-addons.create("Example", "ex", class {
-    constructor() {
-        this.id = this.parent.user.id;
-    }
-
-    reverse() {
-
-    }
-});
-
-client.import("ex");
-
-ex.
-```
-
-</td></tr>
-</table>
+if you want to make addons I highly suggest studying [aepl](https://github.com/paishee/aepl)
 
 </td><td> 
 
@@ -45,19 +18,42 @@ ex.
 
 </table>
 
+<table>
+
+<tr><td> JS </td></tr>
+<tr><td>
+
+```js
+const { Client } = require('noscord.js');                
+const client = new Client();
+
+client.import("addons");
+
+addons.create("Example", "ex", class {
+    constructor() {
+        this.client = this.parent;
+        this.data = [1, 2, 3];
+    }
+    reverse() {
+        return this.data.reverse();
+    }
+});
+
+client.import("ex");
+```
+
+</td></tr>
+</table>
+
 
 <table>
 
 [comment]: <> ( top row )
 
 <tr><th>
-<h3>  Properties  </h3>
-</th><th>
 <h3>  Methods  </h3>
 </th><th>
 <h3>  Classes  </h3>
-</th><th>
-<h3>  Internals  </h3>
 </th></tr>
 
 
@@ -73,7 +69,7 @@ ex.
 
 [comment]: <> (Class)
 [🛈](https://github.com/paishee/noscord.js/wiki/Addon) Addon
-</td><td>
+</td></tr>
 
 
 
