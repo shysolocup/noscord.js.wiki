@@ -1,31 +1,59 @@
-section for creating addons to be imported<br>
-type: `AeplSubClass`<br>
+<table>
+<tr><td>
+
+service class for creating addons
+
+<table>
+
+<tr><td> JS </td></tr>
+<tr><td>
 
 ```js
+const { Client } = require('noscord.js');                
+const client = new Client();
+
 client.import("addons");
 
-
-addons.create("CoolService", "cool", class {
-    constructor() {
-        this.client = this.parent;
-        
-        this.data = [1, 2, 3];
-    }
-});
-
-
-client.import("cool");
-
-
-console.log(cool.data);
+addons.create()
 ```
 
-### [source](https://github.com/paigeroid/noscord.js/tree/main/src/Services/AddonService)
+</td></tr>
+</table>
+
+</td><td> 
+
+`AeplClass`
+
+</td><td>
+
+- [src / Client / index.js](https://github.com/paishee/noscord.js/blob/main/src/Client/index.js)
+- [src / Client](https://github.com/paishee/noscord.js/tree/main/src/Client)
+
+</td></tr>
+
+</table>
+
+<table>
+<tr>
+
+<td>
+
+#### Arguments:
+> - *?settings* `Object`<br>
+> object with different settings for the client<br>
+> possible settings:
+>> - *?intents* `Array` or `Number`: gateway intents for the client
+>> - *?prefix* `String`: prefix for commands
+> <br>
 
 <br>
 
-| <h3>Methods</h3> | <h3>Classes</h3> |
-| - | - |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Addons.create()) create() | [🛈](https://github.com/paigeroid/noscord.js/wiki/Addons.Addon) Addon |
+</td><td>
+
+# [[ + ]](https://github.com/paishee/noscord.js/wiki/Client-Elements)
+
+</td>
+
+</table>
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki) </h1>
