@@ -12,8 +12,8 @@ works the same as [Commands.createSlash()](https://github.com/paishee/noscord.js
 </td><td>
 
 - [src / Client / custard / slashCommand.js](https://github.com/paishee/noscord.js/blob/main/src/Client/custard/slashCommand.js)
-- [src / Services / CommandService / custard/ createSlash.js](https://github.com/paishee/noscord.js/blob/main/src/Services/CommandService/custard/createSlash.js)
-- [src / Services / CommandService / custard/ SlashCommand.js](https://github.com/paishee/noscord.js/blob/main/src/Services/CommandService/custard/SlashCommand.js)
+- [src / Services / CommandService / custard / createSlash.js](https://github.com/paishee/noscord.js/blob/main/src/Services/CommandService/custard/createSlash.js)
+- [src / Services / CommandService / custard / SlashCommand.js](https://github.com/paishee/noscord.js/blob/main/src/Services/CommandService/custard/SlashCommand.js)
 
 
 </td></tr>
