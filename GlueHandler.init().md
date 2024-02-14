@@ -5,7 +5,7 @@ creates a new glued event<br>
 
 > notes:
 > - optional *term* argument lets you filter the event for certain flags
-> - *callback* argument must return an Array
+> - *func* callback argument must return an Array
 > <br>
 
 <br>
