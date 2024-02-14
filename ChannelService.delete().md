@@ -45,6 +45,10 @@ client.on("send", async (ctx) => {
 >
 > - *?settings* `Object`<br>
 > settings for deleting the channel
+> possible settings:<br>
+>> - *after* `String` or `Number`<br>
+>> makes it so it deletes after a timer
+>> <br>
 > <br>
 
 <br>
