@@ -28,7 +28,7 @@ client.on("send", (ctx) => {
 
 </td><td>
 
-- [src / Services / ChannelService / custard / categories.js](https://github.com/paishee/noscord.js/blob/main/src/Services/ChannelService/custard/categories.js.js)
+- [src / Services / ChannelService / custard / categories.js](https://github.com/paishee/noscord.js/blob/main/src/Services/ChannelService/custard/categories.js)
 
 </td></tr>
 
