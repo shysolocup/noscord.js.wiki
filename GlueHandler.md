@@ -72,7 +72,7 @@ module.exports = (handler) => { handler.init(
 <tr><td>
 
 [comment]: <> (Property)
-[🛈](https://github.com/paishee/noscord.js/wiki/GlueHandler.client) client
+[🛈](https://github.com/paishee/noscord.js/wiki/Client) client
 </td><td>
 
 [comment]: <> (Method)
@@ -86,7 +86,7 @@ module.exports = (handler) => { handler.init(
 <tr><td>
 
 [comment]: <> (Property)
-[🛈](https://github.com/paishee/noscord.js/wiki/GlueHandler.types) types
+[🛈](https://github.com/paishee/noscord.js/wiki/Client.types) types
 </td></tr>
 
 
@@ -96,7 +96,7 @@ module.exports = (handler) => { handler.init(
 <tr><td>
 
 [comment]: <> (Property)
-[🛈](https://github.com/paishee/noscord.js/wiki/GlueHandler._base) _base
+[🛈](https://github.com/paishee/noscord.js/wiki/Client._base) _base
 </td></tr>
 
 
