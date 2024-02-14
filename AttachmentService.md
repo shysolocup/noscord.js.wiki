@@ -32,7 +32,9 @@ client.import("attachments");
 
 let imgUrl = "https://raw.githubusercontent.com/paishee/noscord.js/main/assets/mini%20noscord.js.png";
 
-attachments.create(imgUrl, { name: "logo", width: 50, height: 50 });
+client.on("ready", async () => 
+    await attachments.create(imgUrl, { name: "logo", width: 50, height: 50 });
+});
 ```
 
 </td></tr>
