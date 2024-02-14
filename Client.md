@@ -53,4 +53,4 @@ const client = new Client();
 
 </table>
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki) </h1>
+<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki) </h1>
