@@ -23,20 +23,12 @@ events are stored in [Client.events](https://github.com/paishee/noscord.js/wiki/
 <tr><td>
 
 ```js
-const { Client } = require('noscord.js');                
-const client = new Client();
-
-client.import("events");
-
-
-let event = new events.Event();
+let event = new events.Event;
 client.events.push("example", event);
-
 
 client.on("example", (a, b) => {
     console.log(a, b); // 1 2
 });
-
 
 event.fire(1, 2);
 ```
