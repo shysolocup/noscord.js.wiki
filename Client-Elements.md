@@ -35,7 +35,7 @@
 </td><td>
 
 [comment]: <> (Class)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.Event) Event
+[🛈](https://github.com/paishee/noscord.js/wiki/Event) Event
 </td><td>
 
 [comment]: <> (Internal)
@@ -62,7 +62,7 @@
 </td><td>
 
 [comment]: <> (Class)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.Embed) Embed
+[🛈](https://github.com/paishee/noscord.js/wiki/Embed) Embed
 </td><td>
 
 [comment]: <> (Internal)
@@ -88,7 +88,7 @@
 </td><td>
 
 [comment]: <> (Class)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.Button) Button
+[🛈](https://github.com/paishee/noscord.js/wiki/Button) Button
 </td><td>
 
 [comment]: <> (Internal)
@@ -114,7 +114,7 @@
 </td><td>
 
 [comment]: <> (Class)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.Selection) Selection
+[🛈](https://github.com/paishee/noscord.js/wiki/Selection) Selection
 </td><td>
 
 [comment]: <> (Internal)
@@ -140,7 +140,7 @@
 </td><td>
 
 [comment]: <> (Class)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.Row) Row
+[🛈](https://github.com/paishee/noscord.js/wiki/Row) Row
 </td><td>
 
 [comment]: <> (Internal)
@@ -166,7 +166,7 @@
 </td><td>
 
 [comment]: <> (Class)
-[🛈](https://github.com/paishee/noscord.js/wiki/Client.Blank) Blank
+[🛈](https://github.com/paishee/noscord.js/wiki/Blank) Blank
 </td><td>
 
 [comment]: <> (Internal)
