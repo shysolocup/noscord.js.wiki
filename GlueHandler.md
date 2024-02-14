@@ -28,8 +28,7 @@ handles Discord.JS-tied events and acts as a middle-man between Discord.JS, the 
 <tr><td>
 
 ```js
-// src / Services / EventService / glue / events / messageCreate.js
-module.exports = (handler) => { handler.init(
+client._handler.init(
 
     
     name = ["messageCreate", "send"],  // names of the event
@@ -48,7 +47,7 @@ module.exports = (handler) => { handler.init(
     glue = "messageCreate" // what discord.js event it's tied to
 
     
-)}
+);
 ```
 
 </td></tr>
