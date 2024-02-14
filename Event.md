@@ -1,6 +1,33 @@
-creates a new template event<br>
-type: `AeplSubClass`<br><br>
+<table>
+<tr><td>
+
+class for events
+
+if you're looking for specific channel types look to the [Channel Types Guide](https://github.com/paishee/wiki/noscord.js/Channel-Types-Guide)
+</td><td> 
+
+`AeplSubClass`
+
+</td><td>
+
+- [src / Services / EventService / Event.js ](https://github.com/paishee/noscord.js/tree/main/src/Services/EventService/Event.js)
+- [src / Client / index.js](https://github.com/paishee/noscord.js/blob/main/src/Client/index.js)
+
+</td></tr>
+
+</table>
+
+<table>
+
+<tr><td> JS </td></tr>
+<tr><td>
+
 ```js
+const { Client } = require('noscord.js');                
+const client = new Client();
+
+client.import("events");
+
 let event = new events.Event();
 client.events.push("name", event);
 
@@ -13,13 +40,49 @@ client.on("name", (a, b) => {
 event.fire(1, 2);
 ```
 
-### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/EventService/Event.js)
+</td></tr>
+</table>
 
-<br>
+<table>
 
-| <h3>Properties</h3> | <h3>Methods</h3>
-| - | - |
-| [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.Event.listeners) listeners | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.Event.listen()) listen() |
-| | [🛈](https://github.com/paigeroid/noscord.js/wiki/Events.Event.fire()) fire() |
+[comment]: <> ( top row )
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Events) </h1>
+<tr><th>
+<h3>  Properties  </h3>
+</th><th>
+<h3>  Methods  </h3>
+</th></tr>
+
+
+
+[comment]: <> ( 1st row )
+
+
+<tr><td>
+
+[comment]: <> (Property)
+[🛈](https://github.com/paishee/noscord.js/wiki/Event.listeners) listeners
+</td><td>
+
+[comment]: <> (Class)
+[🛈](https://github.com/paishee/noscord.js/wiki/Event.listen()) listen()
+</td></tr>
+
+
+[comment]: <> ( 2nd row )
+
+
+<tr><td>
+
+[comment]: <> (Property)
+</td><td>
+
+[comment]: <> (Class)
+[🛈](https://github.com/paishee/noscord.js/wiki/Event.fire()) fire()
+</td></tr>
+
+
+
+</table>
+
+<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/EventService) </h1>
