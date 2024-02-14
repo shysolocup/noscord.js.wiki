@@ -1,7 +1,7 @@
 <table>
 <tr><td>
 
-class for creating new events
+class for blank events
 
 events are stored in [Client.events](https://github.com/paishee/noscord.js/wiki/Client.events)
 </td><td> 
