@@ -14,7 +14,19 @@ const client = new Client();
 
 client.import("addons");
 
-addons.create()
+addons.create("Example", "ex", class {
+    constructor() {
+        this.id = this.parent.user.id;
+    }
+
+    reverse() {
+
+    }
+});
+
+client.import("ex");
+
+ex.
 ```
 
 </td></tr>
@@ -22,38 +34,49 @@ addons.create()
 
 </td><td> 
 
-`AeplClass`
+`AeplSubClass`
 
 </td><td>
 
+- [src / Services / AddonService](https://github.com/paishee/noscord.js/tree/main/src/Services/AddonService)
 - [src / Client / index.js](https://github.com/paishee/noscord.js/blob/main/src/Client/index.js)
-- [src / Client](https://github.com/paishee/noscord.js/tree/main/src/Client)
 
 </td></tr>
 
 </table>
 
+
 <table>
-<tr>
 
-<td>
+[comment]: <> ( top row )
 
-#### Arguments:
-> - *?settings* `Object`<br>
-> object with different settings for the client<br>
-> possible settings:
->> - *?intents* `Array` or `Number`: gateway intents for the client
->> - *?prefix* `String`: prefix for commands
-> <br>
+<tr><th>
+<h3>  Properties  </h3>
+</th><th>
+<h3>  Methods  </h3>
+</th><th>
+<h3>  Classes  </h3>
+</th><th>
+<h3>  Internals  </h3>
+</th></tr>
 
-<br>
 
+
+[comment]: <> ( 1st row )
+
+
+<tr><td>
+
+[comment]: <> (Method)
+[🛈](https://github.com/paishee/noscord.js/wiki/AddonService.create()) create()
 </td><td>
 
-# [[ + ]](https://github.com/paishee/noscord.js/wiki/Client-Elements)
+[comment]: <> (Class)
+[🛈](https://github.com/paishee/noscord.js/wiki/Addon) Addon
+</td><td>
 
-</td>
+
 
 </table>
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki) </h1>
+<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
