@@ -1,9 +1,9 @@
 <table>
 <tr><td>
 
-class for events
+class for creating new events
 
-if you're looking for specific channel types look to the [Channel Types Guide](https://github.com/paishee/wiki/noscord.js/Channel-Types-Guide)
+events are stored in [Client.events](https://github.com/paishee/noscord.js/wiki/Client.events)
 </td><td> 
 
 `AeplSubClass`
