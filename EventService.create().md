@@ -1,18 +1,34 @@
-creates a new template event<br>
-type: `Function`<br><br>
+<table>
+<tr><td>
+
+creates a new event<br>
+
+<table>
+
+<tr><td> JS </td></tr>
+
+<tr><td>
+
 ```js
+client.import("events");
+
 let event = events.create();
-client.events.push("name", event);
-
-
-client.on("name", (a, b) => {
-    console.log(a, b); // 1 2
-});
-
-
-event.fire(1, 2);
+client.events.push("name", event); 
 ```
 
-### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Services/EventService/index.js)
+</td></tr>
+</table>
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Events) </h1>
+</td><td> 
+
+`Function` `Sync`
+
+</td><td>
+
+- [src / Services / EventService / index.js](https://github.com/paishee/noscord.js/blob/main/src/Services/EventService/index.js)
+
+</td></tr>
+
+</table>
+
+<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/EventService) </h1>
