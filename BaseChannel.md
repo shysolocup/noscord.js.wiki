@@ -19,3 +19,6 @@ events are stored in [Client.events](https://github.com/paishee/noscord.js/wiki/
 </table>
 
 <table>
+
+
+<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/Types) </h1>
