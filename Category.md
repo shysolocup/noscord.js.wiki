@@ -16,7 +16,7 @@ type class for guild category channels<br>
 
 </table>
 
-<table><tr><td>
+<table><tr><td><table><tr><td>
 
 #### Arguments:
 > - *ctx* `CategoryChannel`<br>
@@ -25,7 +25,7 @@ type class for guild category channels<br>
 
 <br>
 
-</td><td>
+</td></tr></table></td><td>
 
 # [[ + ]](https://github.com/paishee/noscord.js/wiki/Category-Elements)
 
