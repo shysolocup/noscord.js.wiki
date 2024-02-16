@@ -3,7 +3,7 @@
 
 creates a new global [Slash Command](https://github.com/paishee/noscord.js/SlashCommand)<br>
 
-works the same as [Commands.createSlash()](https://github.com/paishee/noscord.js/wiki/Commands.createSlash())
+works the same as [CommandService.createSlash()](https://github.com/paishee/noscord.js/wiki/CommandService.createSlash())
 
 </td><td> 
 
