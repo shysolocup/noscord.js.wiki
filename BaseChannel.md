@@ -18,7 +18,34 @@ events are stored in [Client.events](https://github.com/paishee/noscord.js/wiki/
 
 </table>
 
-<table>
+<table><tr>
+<td>
+
+```js
+BaseChannel {
+    id: String,
+    name: String,
+    nsfw: Boolean,
+    type: Number,
+    viewable: Boolean,
+    deletable: Boolean,
+    category: Category,
+    categoryId: String,
+    guild: Guild,
+    guildId: String,
+    url: String,
+    mention: String,
+    timestamps: {
+        created: Timestamp
+    },
+    flags: ChannelFlagsBitField,
+    partial: Boolean
+
+}
+```
+
+</td>
+</tr></table>
 
 
 <br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/Types) </h1>
