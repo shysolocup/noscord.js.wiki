@@ -103,4 +103,4 @@
 </table>
 
 
-<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/Attachment) </h1>
+<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/Attachment) </h1>
