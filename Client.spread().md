@@ -71,7 +71,7 @@ module.exports = (client) => {
 	let timestamp = new Timestamp();
 
 	let embed = new Embed({
-		description: "# Pong!",
+		header: "Pong!",
 		timestamp: timestamp.embed,
 		color: app.colors.blurple,
 		footer: `latency: ${timestamp.latency(ctx)}ms`
