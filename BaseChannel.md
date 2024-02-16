@@ -15,6 +15,15 @@ base channel type that most of the other channels extend from<br>
 
 </table>
 
+<table><tr><td>
+
+#### Arguments:
+> - *ctx* `Channel`<br>
+> the base channel object for it to use as a reference
+> <br>
+
+</td></tr></table>
+
 <table><tr>
 <td>
 
