@@ -1,7 +1,7 @@
 <table>
 <tr><td>
 
-name of the attachment<br>
+string name of the attachment<br>
 
 </td><td> 
 
