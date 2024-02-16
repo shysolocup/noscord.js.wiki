@@ -38,18 +38,7 @@ type class for message attachments<br>
 
 </td><td>
 
-```js
-Attachment {
-    name: String,
-    description: String,
-    embed: String,
-    base: idk,
-    raw: Canvas,
-    width: Number,
-    height: Number,
-    settings: Object
-}
-```
+# [[ + ]](https://github.com/paishee/noscord.js/wiki/Attachment-Elements)
 
 </td>
 </tr></table>
