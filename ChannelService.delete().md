@@ -57,4 +57,4 @@ client.on("send", async (ctx) => {
 
 </table>
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/ChannelService-Elements) </h1>
+<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/ChannelService+) </h1>
