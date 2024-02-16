@@ -10,6 +10,7 @@ base channel type that most of the other channels extend from<br>
 </td><td>
 
 - [src / Services / TypeService / types / BaseChannel](https://github.com/paishee/noscord.js/tree/main/src/Services/TypeService/types/BaseChannel)
+- [src / Services / TypeService / types / BaseChannel / custard / apply.js](https://github.com/paishee/noscord.js/tree/main/src/Services/TypeService/types/BaseChannel/custard/apply.js)
 
 </td></tr>
 
