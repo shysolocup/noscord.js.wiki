@@ -20,7 +20,7 @@
 
 [comment]: <> (Method)
 [🛈](https://github.com/paishee/noscord.js/wiki/Attachment.resize()) resize()
-</td><td>
+</td></tr>
 
 
 [comment]: <> ( 2nd row )
@@ -34,7 +34,7 @@
 
 [comment]: <> (Method)
 [🛈](https://github.com/paishee/noscord.js/wiki/Attachment.circlify()) circlify()
-</td><td>
+</td></tr>
 
 
 [comment]: <> ( 3rd row )
@@ -48,7 +48,7 @@
 
 [comment]: <> (Method)
 [🛈](https://github.com/paishee/noscord.js/wiki/Attachment.blow()) blow()
-</td><td>
+</td></tr>
 
 
 [comment]: <> ( 4th row )
