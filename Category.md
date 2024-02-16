@@ -23,6 +23,8 @@ type class for guild category channels<br>
 > the base Discord.JS category channel object for it to use as a reference
 > <br>
 
+<br>
+
 </td><td>
 
 # [[ + ]](https://github.com/paishee/noscord.js/wiki/Category-Elements)
