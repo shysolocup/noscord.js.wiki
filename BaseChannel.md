@@ -2,9 +2,6 @@
 <tr><td>
 
 base channel type that most of the other channels extend from<br>
-
-events are stored in [Client.events](https://github.com/paishee/noscord.js/wiki/Client.events)
-
 <br>
 </td><td> 
 
