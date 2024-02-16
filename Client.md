@@ -47,7 +47,7 @@ const client = new Client();
 
 </td><td>
 
-# [[ + ]](https://github.com/paishee/noscord.js/wiki/Client-Elements)
+# [[ + ]](https://github.com/paishee/noscord.js/wiki/Client+)
 
 </td>
 
