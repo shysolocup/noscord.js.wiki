@@ -1,54 +1,68 @@
+<table>
+<tr><td>
+
 spreads out data over another directory if you want to have commands in a separate folder<br>
-spread tasks are stored in [Client.spreads](https://github.com/paigeroid/noscord.js/wiki/Client.spreads) and they're ran when the client logs in<br>
 
-type: `Function`<br><br>
-arguments:
-- directory `String`
-- ?data `Array`: data you want to spread (just spreads client if none is given)
-- ?ignore `Array`: files to ignore (automatically contains index.js and index.ts)
-- ?action `Function` what it does with the data
+spread tasks are stored in [Client.spreads](https://github.com/paishee/noscord.js/wiki/Client.spreads) and they're ran when the client logs in<br>
+
+</td><td> 
+
+`Function` `Sync`
+
+</td><td>
+
+- [src / Client / custard / spread.js](https://github.com/paishee/noscord.js/blob/main/src/Client/custard/spread.js)
+- [src / Client / index.js](https://github.com/paishee/noscord.js/blob/main/src/Client/index.js)
+
+</td></tr>
+
+</table>
+
+<table>
+<tr>
+
+<td>
+
+#### Arguments:
+> - *directory* `String`<br>
+> directory you want to spread to<br>
+>
+> - *?data* `Array`<br>
+> arguments you want to spread with it<br>defaults to just the client if not given<br>
+>
+> - *?ignore* `Array`<br>
+> files to ignore in the directory<br>automatically contains index.js and index.ts<br>
+>
+> - *?action* `Function`<br>
+> what the spread does internally with the stuff<br>don't change if you don't know what you're doing
+> <br>
 
 <br>
 
+</td>
+
+</table>
+
+<table>
+
+<tr><td> JS (index.js) </td></tr>
+
+<tr><td>
+
 ```js
-// index.js
-
-const { token } = require('./config.json');
-const { Client } = require('noscord.js');
-const client = new Client({ /* your stuff here */ });
-
-
-client.on("ready", (ctx) => {
-    console.log(`logged in as ${ctx.user.username}`);
-});
-
-
-client.spread("stuff", [client, "test"]);
-client.spread("commands");
-
-
-client.login(token);
+client.spread("src/commands");                     
 ```
 
-<br>
+</td></tr></table>
+
+
+<table>
+
+<tr><td> JS (src/commands/ping.js) </td></tr>
+
+<tr><td>
 
 ```js
-// stuff/thing.js
-
-module.exports = (client, thing) => {
-
-    client.on("ready", () => {
-        console.log(thing); // "test"
-    });
-	
-}
-```
-
-<br>
-
-```js
-// commands/ping.js
-
 module.exports = (client) => {	
 
     client.import("commands", "app", "components");
@@ -69,6 +83,7 @@ module.exports = (client) => {
 }
 ```
 
-### [source](https://github.com/paigeroid/noscord.js/blob/main/src/Client/custard/spread.js)
+</td></tr>
+</table>
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki/Client) </h1>
+<br> <h1> [🢀 Back](https://github.com/paishee/noscord.js/wiki/Client-Elements) </h1>
