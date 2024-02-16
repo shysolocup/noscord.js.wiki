@@ -1,7 +1,7 @@
 <table>
 <tr><td>
 
-string snowflake id for the attachment<br>
+string snowflake id for the channel<br>
 
 </td><td> 
 
