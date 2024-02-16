@@ -87,6 +87,159 @@
 </td></tr>
 
 
+[comment]: <> ( 13th row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/Message) Message
+</td></tr>
+
+
+[comment]: <> ( 14th row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/MessageGroup) MessageGroup
+</td></tr>
+
+
+[comment]: <> ( 15th row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/PrefixCommandRun) PrefixCommandRun
+</td></tr>
+
+
+[comment]: <> ( 16th row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/Role) Role
+</td></tr>
+
+
+[comment]: <> ( 17th row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/RoleGroup) RoleGroup
+</td></tr>
+
+
+[comment]: <> ( 18th row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/SelectChannelGroup) SelectChannelGroup
+</td></tr>
+
+
+[comment]: <> ( 19th row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/SelectMessageGroup) SelectMessageGroup
+</td></tr>
+
+
+[comment]: <> ( 20th row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/SlashCommandRun) SlashCommandRun
+</td></tr>
+
+
+[comment]: <> ( 21st row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/StageChannel) StageChannel
+</td></tr>
+
+
+[comment]: <> ( 22nd row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/Sticker) Sticker
+</td></tr>
+
+
+[comment]: <> ( 23rd row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/StickerGroup) StickerGroup
+</td></tr>
+
+
+[comment]: <> ( 24th row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/TextChannel) TextChannel
+</td></tr>
+
+
+[comment]: <> ( 25th row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/ThreadChannel) ThreadChannel
+</td></tr>
+
+
+[comment]: <> ( 26th row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/User) User
+</td></tr>
+
+
+[comment]: <> ( 27th row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/VictimChannel) VictimChannel
+</td></tr>
+
+
+[comment]: <> ( 28th row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/VictimEmoji) VictimEmoji
+</td></tr>
+
+
+[comment]: <> ( 29th row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/VictimGuild) VictimGuild
+</td></tr>
+
+
+[comment]: <> ( 30th row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/VictimMember) VictimMember
+</td></tr>
+
+
+[comment]: <> ( 31st row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/VictimMessage) VictimMessage
+</td></tr>
+
+
+[comment]: <> ( 32nd row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/VoiceChannel) VoiceChannel
+</td></tr>
+
+
+[comment]: <> ( 33rd row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/VoiceMemberGroup) VoiceMemberGroup
+</td></tr>
+
+
+[comment]: <> ( 34th row )
+<tr><td>
+
+[🛈](https://github.com/paishee/noscord.js/wiki/VoiceState) VoiceState
+</td></tr>
+
 
 </table>
 
