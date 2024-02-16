@@ -1,7 +1,7 @@
 <table>
 <tr><td>
 
-adds a new listener to slash command run events<br>
+adds a new listener to [SlashCommandRun](https://github.com/paishee/noscord.js/wiki/SlashCommandRun) events<br>
 
 <table>
 
