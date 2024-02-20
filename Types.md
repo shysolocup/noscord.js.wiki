@@ -12,6 +12,13 @@
 [comment]: <> ( 2nd row )
 <tr><td>
 
+[🛈](https://github.com/paishee/noscord.js/wiki/Base) Base
+</td></tr>
+
+
+[comment]: <> ( 2nd row )
+<tr><td>
+
 [🛈](https://github.com/paishee/noscord.js/wiki/BaseChannel) BaseChannel
 </td></tr>
 
