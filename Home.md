@@ -13,7 +13,7 @@ and stuff for you to use if you wish
 
 > dev versions with experimental features are here on github:
 > ```console
-> npm i revameg/noscord.js
+> npm i shysolocup/noscord.js
 > ```
 
 <br>
